@@ -44,7 +44,8 @@ img,iframe{max-width:100%}
 /* Hero */
 .hero{position:relative;min-height:100svh;min-height:100dvh;background:var(--teal);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
 .hero-media{position:absolute;inset:0;overflow:hidden;background:var(--teal) url("https://i.ytimg.com/vi/LsA_ida9skE/maxresdefault.jpg") center/cover no-repeat;pointer-events:none}
-.hero-media iframe{position:absolute;top:50%;left:50%;width:177.78vh;height:100vh;transform:translate(-50%,-50%) scale(1.2);border:0}
+.hero-media iframe{position:absolute;top:50%;left:50%;width:177.78vh;height:100vh;transform:translate(-50%,-50%) scale(1.2);border:0;opacity:0;transition:opacity .6s ease}
+.hero-media iframe.is-on{opacity:1}
 @supports (height: 100svh){
   .hero-media iframe{width:177.78svh;height:100svh}
 }
@@ -118,7 +119,7 @@ footer{font-size:12px;color:var(--mute);padding:24px 20px 16px;line-height:1.7;m
 <body>
 <header class="hero">
   <div class="hero-media" id="hero-media">
-    <iframe id="hero-vid" src="https://www.youtube.com/embed/IhQJ6v9-yUw?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=IhQJ6v9-yUw&amp;controls=0&amp;modestbranding=1&amp;playsinline=1&amp;rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;disablekb=1&amp;fs=0&amp;start=2" title="二子山溫泉實景" allow="autoplay; encrypted-media; accelerometer; gyroscope" tabindex="-1"></iframe>
+    <iframe id="hero-vid" src="https://www.youtube.com/embed/IhQJ6v9-yUw?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=IhQJ6v9-yUw&amp;controls=0&amp;modestbranding=1&amp;playsinline=1&amp;rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;disablekb=1&amp;fs=0&amp;start=2&amp;enablejsapi=1&amp;origin=https://igs-shawncheng.github.io" title="二子山溫泉實景" allow="autoplay; encrypted-media; accelerometer; gyroscope" tabindex="-1"></iframe>
   </div>
   <div class="hero-shade"></div>
   <div class="hero-copy">
@@ -212,18 +213,43 @@ footer{font-size:12px;color:var(--mute);padding:24px 20px 16px;line-height:1.7;m
 (function () {
   var media = document.getElementById("hero-media");
   var iframe = document.getElementById("hero-vid");
-  function fallback() {
+  function solid() {
     if (iframe && iframe.parentNode) iframe.remove();
     if (media) {
       media.style.background = "#0f241f";
       media.style.backgroundImage = "none";
     }
   }
+  function hideVideo() {
+    if (iframe && iframe.parentNode) iframe.remove();
+  }
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    fallback();
+    hideVideo();
     return;
   }
-  if (iframe) iframe.addEventListener("error", fallback);
+  if (iframe) iframe.addEventListener("error", solid);
+  window.onYouTubeIframeAPIReady = function () {
+    if (!window.YT || !YT.Player) return;
+    new YT.Player("hero-vid", {
+      events: {
+        onReady: function (e) {
+          e.target.mute();
+          e.target.playVideo();
+        },
+        onStateChange: function (e) {
+          if (e.data === 1) {
+            var el = document.getElementById("hero-vid");
+            if (el) el.classList.add("is-on");
+          }
+        },
+        onError: solid
+      }
+    });
+  };
+  var s = document.createElement("script");
+  s.src = "https://www.youtube.com/iframe_api";
+  s.onerror = function () {};
+  document.head.appendChild(s);
 })();
 </script>
 </body>
