@@ -3,87 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#8b1e2d">
+<meta name="theme-color" content="#1B3B4B">
 <title>1/9–1/10 蘇澳煙波二日遊</title>
 <meta name="description" content="2027/1/9（六）～1/10（日）蘇澳煙波二日遊：固定主軸、香雞城周邊停車、晴天／雨天隨選候選景點與行前檢查表。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="1/9–1/10 蘇澳煙波二日遊">
 <meta property="og:description" content="永和出發｜固定主軸＋隨選候選清單">
 <meta property="og:url" content="https://igs-shawncheng.github.io/trips/0109-suao/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--red:#8b1e2d;--gold:#c9a24a;--green:#2f6b4f;--bg:#faf6f0;--card:#fff;--ink:#2a2420;--mute:#7a6f66;--line:#ece4d9}
+:root{--sea:#1B3B4B;--sea2:#264E63;--gold:#B8844A;--gold2:#D9A76A;--rain:#4D6B7A;--leaf:#4A6B5D;--bg:#F6F2EA;--card:#FFFDFA;--ink:#22303A;--mute:#6E6A62;--line:#E9E1D3}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
-.wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
-header{background:linear-gradient(160deg,#8b1e2d,#5c1220);color:#fff;padding:26px 20px 22px;border-radius:0 0 24px 24px;margin:0 -16px 16px}
-header .tag{display:inline-block;background:rgba(255,255,255,.18);border-radius:99px;padding:2px 12px;font-size:13px;margin-bottom:10px}
-header h1{font-size:25px;line-height:1.3;margin-bottom:6px}
-header p{font-size:15px;opacity:.92}
-h2{font-size:19px;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
-h3.sub{font-size:15px;color:var(--mute);margin:14px 2px 8px;font-weight:700}
-.card{background:var(--card);border-radius:16px;padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 3px rgba(0,0,0,.06);border:1px solid var(--line)}
-.park{background:#fff4d6;border:2px solid var(--gold);border-radius:14px;padding:12px 14px;font-size:15px;margin:0 0 12px}
-.park b{color:var(--red)}
-.tabs{display:flex;gap:5px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
-.tabs button{flex:1;border:2px solid var(--red);background:#fff;color:var(--red);font-size:14px;font-weight:700;border-radius:12px;padding:8px 1px;font-family:inherit;white-space:nowrap}
-.tabs button.on{background:var(--red);color:#fff}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:var(--bg);background-image:radial-gradient(120% 60% at 85% -5%,rgba(217,167,106,.22),transparent 60%),radial-gradient(90% 50% at -10% 30%,rgba(38,78,99,.08),transparent 60%),linear-gradient(180deg,#F8F4ED 0%,#F6F2EA 50%,#F3EEE4 100%);background-attachment:fixed}
+.wrap{max-width:560px;margin:0 auto;padding:14px 16px 44px}
+.i{width:15px;height:15px;flex:none}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:26px;color:#FBF7F0;min-height:236px;background:linear-gradient(150deg,#16323F 0%,#1B3B4B 38%,#2E5668 62%,#7A6448 86%,#B8844A 100%);box-shadow:0 18px 40px -18px rgba(27,59,75,.55),0 2px 6px rgba(27,59,75,.12)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 78% 62%,rgba(243,210,154,.28),transparent 70%);pointer-events:none}
+.hero-art{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;padding:26px 22px 78px}
+.hero .tag{display:inline-block;font-size:12px;letter-spacing:.14em;font-weight:500;padding:4px 12px;border-radius:99px;border:1px solid rgba(243,210,154,.55);background:rgba(255,255,255,.08);color:#F6E3C2;backdrop-filter:blur(4px)}
+.hero h1 span{display:block;font-size:.82em;letter-spacing:.08em;color:#F6E3C2;font-weight:600;margin-bottom:2px}
+.hero h1{font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;font-size:27px;line-height:1.35;letter-spacing:.04em;margin:14px 0 6px;text-shadow:0 1px 12px rgba(0,0,0,.18)}
+.hero p{font-size:14.5px;color:rgba(251,247,240,.88);letter-spacing:.03em}
+.hero-line{display:flex;align-items:center;gap:10px;margin-top:14px;color:#F3D29A}
+.hero-line span{height:1px;width:34px;background:linear-gradient(90deg,transparent,#F3D29A)}
+.hero-line span:last-child{background:linear-gradient(90deg,#F3D29A,transparent)}
+.hero-line .i{width:18px;height:18px}
+/* tabs */
+.tabs{position:sticky;top:0;z-index:10;margin:14px -16px 4px;padding:8px 0;background:rgba(246,242,234,.72);-webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2)}
+.tabs-in{display:flex;gap:6px;overflow-x:auto;padding:2px 16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs-in::-webkit-scrollbar{display:none}
+.tabs button{flex:1 0 auto;white-space:nowrap;border:1px solid #E2D8C7;background:rgba(255,253,250,.85);color:var(--sea2);font:500 14.5px/1 "Noto Sans TC",sans-serif;letter-spacing:.03em;border-radius:99px;padding:10px 12px;cursor:pointer;transition:background .2s,color .2s,box-shadow .2s,border-color .2s}
+.tabs button.on{background:linear-gradient(160deg,#264E63,#1B3B4B);border-color:transparent;color:#FBF7F0;box-shadow:0 6px 14px -6px rgba(27,59,75,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+/* headings */
+h2.sec{font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;font-size:20px;letter-spacing:.05em;margin:26px 2px 12px;display:flex;align-items:center;gap:10px;color:var(--sea)}
+.sec-ic{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:11px;background:#EFE6D6;color:var(--gold)}
+.sec-ic .i{width:17px;height:17px}
+.sec-sun{color:var(--leaf)} .sec-sun .sec-ic{background:#E4EBE5;color:var(--leaf)}
+.sec-rain{color:var(--rain)} .sec-rain .sec-ic{background:#E3E9EC;color:var(--rain)}
+.sec-park .sec-ic,.sec-check .sec-ic{background:#F3E9D6;color:var(--gold)}
+h2.sec:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(184,132,74,.35),transparent)}
+/* cards */
+.card{position:relative;background:var(--card);border-radius:18px;padding:15px 16px 15px 18px;margin-bottom:12px;border:1px solid var(--line);box-shadow:0 1px 2px rgba(60,45,25,.04),0 8px 22px -14px rgba(60,45,25,.22);overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--sea2)}
+.c-park:before{background:var(--gold2)}
+.c-sun:before{background:var(--leaf)}
+.c-rain:before{background:var(--rain)}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.top h3{font-size:17px;line-height:1.35}
-.when{font-size:14px;font-weight:700;color:var(--red);white-space:nowrap;text-align:right}
-.where{font-size:14px;color:var(--mute);margin-top:2px}
-.note{font-size:14px;margin-top:4px}
-.badge{display:inline-block;font-size:12px;border-radius:6px;padding:1px 7px;margin-right:4px;vertical-align:1px}
-.b-free{background:#e2f0e8;color:var(--green)}
-.b-in{background:#e8eef8;color:#2b4a7a}
-.b-out{background:#fff3d6;color:#8a6410}
-.links{display:flex;gap:8px;margin-top:10px}
-.btn{flex:1;display:block;text-align:center;background:var(--red);color:#fff;text-decoration:none;border-radius:10px;padding:9px 6px;font-weight:600;font-size:15px}
-.btn.ghost{background:#fff;color:var(--red);border:2px solid var(--red)}
-.callout{background:#fff8e6;border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0}
-ul.tips{padding-left:18px;font-size:15px;margin-top:6px}
-ul.tips li{margin-bottom:4px}
-.chk{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px;cursor:pointer}
+.top h3{font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;font-size:17.5px;line-height:1.4;letter-spacing:.02em;color:#1F2E37}
+.when{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:500;color:var(--gold);white-space:nowrap;background:#F8F1E3;border-radius:99px;padding:2px 9px 2px 7px}
+.when .i{width:12.5px;height:12.5px}
+.where{display:flex;align-items:flex-start;gap:5px;font-size:13.5px;color:var(--mute);margin-top:3px}
+.where .i{width:13.5px;height:13.5px;margin-top:4px;color:#9A8F7E}
+.note{font-size:14px;margin-top:6px;color:#3B444A}
+.badge{display:inline-block;font-size:11.5px;font-weight:500;letter-spacing:.03em;border-radius:6px;padding:1px 7px;margin-right:5px;vertical-align:1px}
+.b-free{background:#E6EFE8;color:var(--leaf)}
+.b-in{background:#E5ECEF;color:var(--rain)}
+.b-out{background:#F7EBD6;color:#8A5E2A}
+ul.tips{list-style:none;margin-top:8px;font-size:14.5px}
+ul.tips li{position:relative;padding-left:16px;margin-bottom:4px}
+ul.tips li:before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--gold2);background:#FFFDF9}
+ul.tips b{color:var(--sea)}
+/* timeline */
+.timeline{position:relative;padding-left:40px}
+.timeline:before{content:"";position:absolute;left:16px;top:22px;bottom:34px;width:2px;border-radius:2px;background:linear-gradient(180deg,var(--gold2),rgba(217,167,106,.25))}
+.tl-item{position:relative}
+.tl-no{position:absolute;left:-40px;top:14px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Noto Serif TC",serif;font-weight:700;font-size:13px;letter-spacing:.02em;color:#FBF7F0;background:linear-gradient(160deg,#2E5668,#1B3B4B);box-shadow:0 0 0 4px var(--bg),0 4px 10px -4px rgba(27,59,75,.6)}
+.c-core:before{background:linear-gradient(180deg,var(--sea2),var(--gold2))}
+/* parking note */
+.park{position:relative;background:linear-gradient(135deg,#FBF4E4,#F7EEDA);border:1px solid #E8D5AE;border-radius:16px;padding:13px 15px 13px 42px;font-size:14.5px;margin:0 0 12px;color:#4A4034;box-shadow:0 6px 18px -14px rgba(120,85,35,.4)}
+.park .park-ic{position:absolute;left:15px;top:16px;width:18px;height:18px;color:var(--gold)}
+.park b{color:var(--sea)}
+/* buttons */
+.links{display:flex;gap:7px;margin-top:12px}
+.btn{flex:1 1 0;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:5px;text-align:center;text-decoration:none;border-radius:99px;padding:9px 6px;font-weight:500;font-size:14px;letter-spacing:.02em;line-height:1.3;transition:transform .12s}
+.btn .i{width:14.5px;height:14.5px}
+.btn:active{transform:scale(.97)}
+.b-nav{background:linear-gradient(160deg,#2A5468,#1B3B4B);color:#FBF7F0;box-shadow:0 6px 14px -8px rgba(27,59,75,.75),inset 0 1px 0 rgba(255,255,255,.12)}
+.b-view{background:#FBF3E4;color:#8A5E2A;border:1px solid #E3C89B}
+.b-tel{background:#FFFDFA;color:var(--sea2);border:1px solid #CFC6B6}
+.b-tel span{font-size:13px}.b-tel{flex:1.25 1 0;padding-left:4px;padding-right:4px}
+/* checklist */
+.checklist{background:linear-gradient(160deg,#FFFCF5,#FBF4E6);border-color:#EADCC2;padding:6px 16px 6px 18px}
+.checklist:before{background:var(--gold2)}
+.chk{position:relative;display:flex;align-items:flex-start;gap:12px;padding:12px 0;border-bottom:1px dashed #E6D8BE;font-size:14.5px;cursor:pointer}
 .chk:last-child{border-bottom:0}
-.chk input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--red)}
-.chk.done span{color:var(--mute);text-decoration:line-through}
-footer{font-size:12px;color:var(--mute);margin-top:26px;line-height:1.7}
-footer a{color:var(--mute)}
+.chk input{position:absolute;opacity:0;width:1px;height:1px}
+.chk .box{order:-1;flex:none;width:23px;height:23px;margin-top:1px;border-radius:8px;border:1.5px solid #CDB48A;background:#FFFDF9;display:flex;align-items:center;justify-content:center;color:transparent;transition:background .22s,border-color .22s,box-shadow .22s}
+.chk .box .i{width:15px;height:15px;stroke-width:2.6;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .3s .05s ease}
+.chk input:checked ~ .box{background:linear-gradient(160deg,#2A5468,#1B3B4B);border-color:transparent;color:#F6E3C2;box-shadow:0 4px 10px -5px rgba(27,59,75,.7)}
+.chk input:checked ~ .box .i{stroke-dashoffset:0}
+.chk input:focus-visible ~ .box{outline:2px solid var(--gold2);outline-offset:2px}
+.chk span{position:relative;transition:color .25s}
+.chk span:after{content:"";position:absolute;left:0;top:52%;height:1px;width:0;background:#9A8F7E;transition:width .3s ease}
+.chk.done span{color:#9A9186}
+.chk.done span:after{width:100%}
+footer{font-size:12px;color:#8A8175;margin-top:28px;line-height:1.8;text-align:center;letter-spacing:.02em}
 .hidden{display:none}
+@media (max-width:350px){.btn{font-size:13px;padding:8px 4px}.b-tel span{font-size:12px}.hero h1{font-size:24px}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-  <span class="tag">2027/1/9（六）～1/10（日）</span>
-  <h1>♨️ 1/9–1/10 蘇澳煙波二日遊</h1>
-  <p>永和出發｜固定主軸＋隨選候選清單</p>
+<header class="hero">
+  <svg class="hero-art" viewBox="0 0 390 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F3D29A" stop-opacity=".95"/><stop offset=".55" stop-color="#D9A76A" stop-opacity=".35"/><stop offset="1" stop-color="#D9A76A" stop-opacity="0"/></radialGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B3B4B" stop-opacity="0"/><stop offset="1" stop-color="#122B38" stop-opacity=".55"/></linearGradient>
+    </defs>
+    <circle cx="292" cy="150" r="78" fill="url(#sun)"/>
+    <circle cx="292" cy="150" r="27" fill="#F6DDAE" fill-opacity=".85"/>
+    <path d="M0 150 C40 118 70 104 104 122 C132 90 168 84 196 112 C224 98 250 104 272 124" fill="none" stroke="#F6F2EA" stroke-opacity=".28" stroke-width="1.4"/>
+    <path d="M236 134 C270 112 300 106 330 120 C352 110 372 112 390 122" fill="none" stroke="#F6F2EA" stroke-opacity=".22" stroke-width="1.4"/>
+    <path d="M150 128 L166 104 L174 116 L182 100 L196 112" fill="none" stroke="#F6F2EA" stroke-opacity=".35" stroke-width="1.2"/>
+    <rect x="0" y="150" width="390" height="100" fill="url(#sea)"/>
+    <g fill="none" stroke="#F6F2EA" stroke-linecap="round">
+      <path d="M14 166 q12 -5 24 0 t24 0 t24 0 t24 0" stroke-opacity=".38" stroke-width="1.3"/>
+      <path d="M150 176 q12 -5 24 0 t24 0 t24 0 t24 0 t24 0" stroke-opacity=".3" stroke-width="1.3"/>
+      <path d="M40 190 q12 -5 24 0 t24 0 t24 0 t24 0 t24 0" stroke-opacity=".26" stroke-width="1.3"/>
+      <path d="M230 204 q12 -5 24 0 t24 0 t24 0 t24 0" stroke-opacity=".22" stroke-width="1.3"/>
+      <path d="M8 222 q12 -5 24 0 t24 0 t24 0" stroke-opacity=".18" stroke-width="1.3"/>
+    </g>
+    <g fill="none" stroke="#F3D29A" stroke-linecap="round">
+      <path d="M312 96 c-6 -8 6 -13 0 -22" stroke-opacity=".7" stroke-width="1.5"/>
+      <path d="M326 100 c-6 -8 6 -13 0 -22" stroke-opacity=".55" stroke-width="1.5"/>
+      <path d="M340 94 c-6 -8 6 -13 0 -22" stroke-opacity=".4" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(322 176)" fill="#F6F2EA" fill-opacity=".8">
+      <path d="M0 0 L0 -26 L16 -18 L0 -11 Z"/>
+      <path d="M-9 2 h18 l-4 6 h-10 z"/>
+    </g>
+    <g fill="none" stroke="#F3D29A" stroke-opacity=".55" stroke-width="1.2">
+      <ellipse cx="70" cy="214" rx="26" ry="5"/><ellipse cx="70" cy="214" rx="15" ry="3"/>
+    </g>
+  </svg>
+  <div class="hero-in">
+    <span class="tag">2027.01.09 SAT – 01.10 SUN</span>
+    <h1><span>1/9–1/10</span> 蘇澳煙波二日遊</h1>
+    <p>永和出發｜固定主軸＋隨選候選清單</p>
+    <div class="hero-line"><span></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14.5h16a8 8 0 0 1-16 0z"/><path d="M9 10.5c-1.2-1.6 1.2-2.6 0-4.4M12.5 10.5c-1.2-1.6 1.2-2.6 0-4.4M16 10.5c-1.2-1.6 1.2-2.6 0-4.4"/></svg><span></span></div>
+  </div>
 </header>
 
-<div class="tabs" role="tablist">
+<nav class="tabs" role="tablist"><div class="tabs-in">
   <button class="on" data-f="all">全部</button>
   <button data-f="core">主軸</button>
   <button data-f="park">停車</button>
   <button data-f="sun">晴天動物</button>
   <button data-f="rain">雨天室內</button>
-</div>
+</div></nav>
 
 <section data-s="core">
-<h2>📌 固定主軸</h2>
+<h2 class="sec sec-core"><span class="sec-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 21V4"/><path d="M5.5 4.5h12l-2.2 4 2.2 4h-12"/></svg></span><span>固定主軸</span></h2>
 
-<div class="card">
-  <div class="top"><h3>🍗 香雞城宜蘭店</h3><span class="when">1/9 中午</span></div>
-  <div class="where">宜蘭市東港路二段 567 號｜11:00–19:00</div>
+<div class="timeline"><div class="tl-item"><span class="tl-no">01</span><div class="card c-core">
+  <div class="top"><h3>香雞城宜蘭店</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>1/9 中午</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>宜蘭市東港路二段 567 號｜11:00–19:00</div>
   <ul class="tips">
     <li>近國 5 宜蘭交流道</li>
     <li><b>不接受訂位</b>，現場點餐</li>
     <li><b>只收現金</b></li>
   </ul>
-  <div class="links"><a class="btn" href="tel:039360319">📞 03-936-0319</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E9%9B%9E%E5%9F%8E%E5%AE%9C%E8%98%AD%E5%BA%97%20%E5%AE%9C%E8%98%AD%E5%B8%82%E6%9D%B1%E6%B8%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5567%E8%99%9F">導航</a></div>
-</div>
+  <div class="links"><a class="btn b-tel" href="tel:039360319"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.2l1.6 4.2-2 1.3a11 11 0 0 0 6.7 6.7l1.3-2 4.2 1.6V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>03-936-0319</span></a><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E9%A6%99%E9%9B%9E%E5%9F%8E%E5%AE%9C%E8%98%AD%E5%BA%97%20%E5%AE%9C%E8%98%AD%E5%B8%82%E6%9D%B1%E6%B8%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5567%E8%99%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
+</div></div>
 
-<div class="card">
-  <div class="top"><h3>♨️ 煙波蘇澳四季雙泉館</h3><span class="when">1/9 下午＆晚</span></div>
-  <div class="where">蘇澳鎮中正路 38 號｜15:00 入住</div>
+<div class="tl-item"><span class="tl-no">02</span><div class="card c-core">
+  <div class="top"><h3>煙波蘇澳四季雙泉館</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>1/9 下午＆晚</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>蘇澳鎮中正路 38 號｜15:00 入住</div>
   <ul class="tips">
     <li>可提早登記川原天幕泳池（07:00–22:00）</li>
     <li>停 B1–B2 <b>平面車位</b>（避開機械車位）</li>
@@ -91,124 +181,125 @@ footer a{color:var(--mute)}
     <li>晚餐 <b>朝晴庭</b> 17:30–21:00：雙人分享餐憑證換冬季海鮮鍋</li>
     <li>5 歲共鍋清潔費 $100＋10%</li>
   </ul>
-  <div class="links"><a class="btn" href="tel:039966600">📞 朝晴庭 03-996-6600 轉 1161</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E7%85%99%E6%B3%A2%E5%A4%A7%E9%A3%AF%E5%BA%97%E8%98%87%E6%BE%B3%E5%9B%9B%E5%AD%A3%E9%9B%99%E6%B3%89%E9%A4%A8">導航</a></div>
-</div>
+  <div class="links"><a class="btn b-tel" href="tel:039966600"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.2l1.6 4.2-2 1.3a11 11 0 0 0 6.7 6.7l1.3-2 4.2 1.6V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>朝晴庭 03-996-6600 轉 1161</span></a><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E7%85%99%E6%B3%A2%E5%A4%A7%E9%A3%AF%E5%BA%97%E8%98%87%E6%BE%B3%E5%9B%9B%E5%AD%A3%E9%9B%99%E6%B3%89%E9%A4%A8"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
+</div></div>
 
-<div class="card">
-  <div class="top"><h3>🥞 早午餐＆黑卡延退</h3><span class="when">1/10 早上</span></div>
-  <div class="where">朝晴庭早午餐 06:30–13:30</div>
+<div class="tl-item"><span class="tl-no">03</span><div class="card c-core">
+  <div class="top"><h3>早午餐＆黑卡延退</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>1/10 早上</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>朝晴庭早午餐 06:30–13:30</div>
   <ul class="tips">
     <li>睡飽慢吃，再泡最後一輪雙泉</li>
     <li>依黑卡延退券時間從容退房</li>
     <li>退房後從候選景點隨選一站，或直接回永和</li>
   </ul>
   <p class="note">連假後週末車流較鬆；週日 15:00–20:00 國 5 高乘載（三人符合）。</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E7%85%99%E6%B3%A2%E5%A4%A7%E9%A3%AF%E5%BA%97%E8%98%87%E6%BE%B3%E5%9B%9B%E5%AD%A3%E9%9B%99%E6%B3%89%E9%A4%A8%20%E6%9C%9D%E6%99%B4%E5%BA%AD">導航</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E7%85%99%E6%B3%A2%E5%A4%A7%E9%A3%AF%E5%BA%97%E8%98%87%E6%BE%B3%E5%9B%9B%E5%AD%A3%E9%9B%99%E6%B3%89%E9%A4%A8%20%E6%9C%9D%E6%99%B4%E5%BA%AD"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
 </div>
+</div></div>
 </section>
 
 <section data-s="park">
-<h2>🅿️ 香雞城周邊停車</h2>
-<div class="park">中信市區免費停車：配合<b>嘟嘟房、台灣聯通、24TPS、車麻吉</b>。<br>詮營 2026/12/31 結束配合；出發前用 App 確認站點支援。</div>
+<h2 class="sec sec-park"><span class="sec-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M9.5 17V7.5h3.3a2.9 2.9 0 0 1 0 5.8H9.5"/></svg></span><span>香雞城周邊停車</span></h2>
+<div class="park"><svg class="i park-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M9.5 17V7.5h3.3a2.9 2.9 0 0 1 0 5.8H9.5"/></svg>中信市區免費停車：配合<b>嘟嘟房、台灣聯通、24TPS、車麻吉</b>。<br>詮營 2026/12/31 結束配合；出發前用 App 確認站點支援。</div>
 
-<div class="card">
-  <div class="top"><h3>嘟嘟房 宜蘭幸福轉運站</h3><span class="when">步行 5–7 分</span></div>
-  <div class="where">宜蘭市和睦段 172 地號｜近幾米公園</div>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%98%9F%E5%98%9F%E6%88%BF%20%E5%AE%9C%E8%98%AD%E5%B9%B8%E7%A6%8F%E8%BD%89%E9%81%8B%E7%AB%99">導航</a></div>
+<div class="card c-park">
+  <div class="top"><h3>嘟嘟房 宜蘭幸福轉運站</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>步行 5–7 分</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>宜蘭市和睦段 172 地號｜近幾米公園</div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E5%98%9F%E5%98%9F%E6%88%BF%20%E5%AE%9C%E8%98%AD%E5%B9%B8%E7%A6%8F%E8%BD%89%E9%81%8B%E7%AB%99"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>嘟嘟房 宜蘭中山公園站</h3><span class="when">步行 7–9 分</span></div>
-  <div class="where">宜蘭市中山路二段 482 號</div>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%98%9F%E5%98%9F%E6%88%BF%20%E5%AE%9C%E8%98%AD%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9C%92%E7%AB%99%20%E5%AE%9C%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5482%E8%99%9F">導航</a></div>
+<div class="card c-park">
+  <div class="top"><h3>嘟嘟房 宜蘭中山公園站</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>步行 7–9 分</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>宜蘭市中山路二段 482 號</div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E5%98%9F%E5%98%9F%E6%88%BF%20%E5%AE%9C%E8%98%AD%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9C%92%E7%AB%99%20%E5%AE%9C%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5482%E8%99%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>嘟嘟房 宜蘭中山站</h3><span class="when">步行 7–9 分</span></div>
-  <div class="where">宜蘭市中山路二段 518 號</div>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%98%9F%E5%98%9F%E6%88%BF%20%E5%AE%9C%E8%98%AD%E4%B8%AD%E5%B1%B1%E7%AB%99%20%E5%AE%9C%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5518%E8%99%9F">導航</a></div>
+<div class="card c-park">
+  <div class="top"><h3>嘟嘟房 宜蘭中山站</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>步行 7–9 分</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>宜蘭市中山路二段 518 號</div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E5%98%9F%E5%98%9F%E6%88%BF%20%E5%AE%9C%E8%98%AD%E4%B8%AD%E5%B1%B1%E7%AB%99%20%E5%AE%9C%E8%98%AD%E5%B8%82%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%BA%8C%E6%AE%B5518%E8%99%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>安泊停車 東門停車場</h3><span class="when">步行 1–2 分</span></div>
-  <div class="where">宜蘭市東港路橋 199 號（橋下）</div>
+<div class="card c-park">
+  <div class="top"><h3>安泊停車 東門停車場</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>步行 1–2 分</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>宜蘭市東港路橋 199 號（橋下）</div>
   <p class="note"><span class="badge b-out">雨天備案</span>自費，離香雞城最近</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E6%B3%8A%E5%81%9C%E8%BB%8A%20%E6%9D%B1%E9%96%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E5%B8%82%E6%9D%B1%E6%B8%AF%E8%B7%AF%E6%A9%8B199%E8%99%9F">導航</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E6%B3%8A%E5%81%9C%E8%BB%8A%20%E6%9D%B1%E9%96%80%E5%81%9C%E8%BB%8A%E5%A0%B4%20%E5%AE%9C%E8%98%AD%E5%B8%82%E6%9D%B1%E6%B8%AF%E8%B7%AF%E6%A9%8B199%E8%99%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a></div>
 </div>
 </section>
 
 <section data-s="sun">
-<h2>☀️ 晴天／動物互動</h2>
+<h2 class="sec sec-sun"><span class="sec-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></span><span>晴天／動物互動</span></h2>
 
-<div class="card">
-  <div class="top"><h3>🦙 星夢森林劇場</h3><span class="when">09:00–17:00</span></div>
-  <div class="where">冬山鄉境安二路 323 號｜全票約 $230</div>
+<div class="card c-sun">
+  <div class="top"><h3>星夢森林劇場</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>09:00–17:00</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>冬山鄉境安二路 323 號｜全票約 $230</div>
   <p class="note"><span class="badge b-free">2026 人氣王</span>乾淨無異味，水豚、梅花鹿溫馴，兒童遊具多</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E5%A4%A2%E6%A3%AE%E6%9E%97%E5%8A%87%E5%A0%B4%20%E5%86%AC%E5%B1%B1%E9%84%89%E5%A2%83%E5%AE%89%E4%BA%8C%E8%B7%AF323%E8%99%9F">導航</a><a class="btn ghost" href="https://izzychou.com/stardream-forest-theater/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E5%A4%A2%E6%A3%AE%E6%9E%97%E5%8A%87%E5%A0%B4%20%E5%86%AC%E5%B1%B1%E9%84%89%E5%A2%83%E5%AE%89%E4%BA%8C%E8%B7%AF323%E8%99%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://izzychou.com/stardream-forest-theater/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>🦘 蘭陽動植物王國</h3><span class="when">10:00–17:00</span></div>
-  <div class="where">壯圍鄉｜全票約 $280</div>
+<div class="card c-sun">
+  <div class="top"><h3>蘭陽動植物王國</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>10:00–17:00</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>壯圍鄉｜全票約 $280</div>
   <p class="note"><span class="badge b-free">免費停車</span>近香雞城；袋鼠、水豚、羊駝＋多肉 DIY，有室內雨棚</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E8%98%AD%E9%99%BD%E5%8B%95%E6%A4%8D%E7%89%A9%E7%8E%8B%E5%9C%8B">導航</a><a class="btn ghost" href="https://myjourney.tw/yilananimalkingdom/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E8%98%AD%E9%99%BD%E5%8B%95%E6%A4%8D%E7%89%A9%E7%8E%8B%E5%9C%8B"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://myjourney.tw/yilananimalkingdom/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>🏯 綠舞日式主題園區</h3></div>
-  <div class="where">五結鄉五濱路二段 459 號</div>
+<div class="card c-sun">
+  <div class="top"><h3>綠舞日式主題園區</h3></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>五結鄉五濱路二段 459 號</div>
   <p class="note">高質感日式庭園，可穿浴衣、餵水豚梅花鹿、手作 DIY</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E8%88%9E%E6%97%A5%E5%BC%8F%E4%B8%BB%E9%A1%8C%E5%9C%92%E5%8D%80">導航</a><a class="btn ghost" href="https://natsuphil.com/yilan/dancewoods/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E8%88%9E%E6%97%A5%E5%BC%8F%E4%B8%BB%E9%A1%8C%E5%9C%92%E5%8D%80"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://natsuphil.com/yilan/dancewoods/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>🎭 宜蘭傳藝園區</h3><span class="when">09:00–18:00</span></div>
-  <div class="where">五結鄉｜大人線上 $135</div>
+<div class="card c-sun">
+  <div class="top"><h3>宜蘭傳藝園區</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>09:00–18:00</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>五結鄉｜大人線上 $135</div>
   <p class="note"><span class="badge b-free">未滿 6 歲免費</span>古街散步、看表演、DIY；回程五結順路</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E5%82%B3%E7%B5%B1%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83%20%E5%AE%9C%E8%98%AD%E5%82%B3%E8%97%9D%E5%9C%92%E5%8D%80">導航</a><a class="btn ghost" href="https://kafu.tw/px-sunmake/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E5%82%B3%E7%B5%B1%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83%20%E5%AE%9C%E8%98%AD%E5%82%B3%E8%97%9D%E5%9C%92%E5%8D%80"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://kafu.tw/px-sunmake/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 </section>
 
 <section data-s="rain">
-<h2>☔ 雨天／全室內放電</h2>
+<h2 class="sec sec-rain"><span class="sec-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 15.5a4.2 4.2 0 0 1-.6-8.3A5.6 5.6 0 0 1 17.2 8.4 3.6 3.6 0 0 1 17 15.5z"/><path d="M8.5 18.2 7.7 20.5M12.3 18.2l-.8 2.3M16 18.2l-.8 2.3"/></svg></span><span>雨天／全室內放電</span></h2>
 
-<div class="card">
-  <div class="top"><h3>🖍️ 蜡藝蜡筆城堡</h3><span class="when">08:30–17:30</span></div>
-  <div class="where">蘇澳鎮海山西路 500 號</div>
+<div class="card c-rain">
+  <div class="top"><h3>蜡藝蜡筆城堡</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>08:30–17:30</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>蘇澳鎮海山西路 500 號</div>
   <p class="note"><span class="badge b-in">室內</span>蘇澳交流道旁；4 項 DIY＋8 層樓彩虹溜滑梯</p>
-  <div class="links"><a class="btn" href="tel:039907101">📞 03-990-7101</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E8%9C%A1%E8%97%9D%E8%9C%A1%E7%AD%86%E5%9F%8E%E5%A0%A1%20%E8%98%87%E6%BE%B3%E9%8E%AE%E6%B5%B7%E5%B1%B1%E8%A5%BF%E8%B7%AF500%E8%99%9F">導航</a><a class="btn ghost" href="https://bjsmile.tw/post-27378810/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-tel" href="tel:039907101"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.2l1.6 4.2-2 1.3a11 11 0 0 0 6.7 6.7l1.3-2 4.2 1.6V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>03-990-7101</span></a><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E8%9C%A1%E8%97%9D%E8%9C%A1%E7%AD%86%E5%9F%8E%E5%A0%A1%20%E8%98%87%E6%BE%B3%E9%8E%AE%E6%B5%B7%E5%B1%B1%E8%A5%BF%E8%B7%AF500%E8%99%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://bjsmile.tw/post-27378810/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>🐐 遛遛三星</h3><span class="when">10:00–17:00</span></div>
-  <div class="where">三星鄉｜全票 $250，2–6 歲半價</div>
+<div class="card c-rain">
+  <div class="top"><h3>遛遛三星</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>10:00–17:00</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>三星鄉｜全票 $250，2–6 歲半價</div>
   <p class="note"><span class="badge b-in">室內</span><span class="badge b-free">2026 新開幕</span>室內農場，餵動物＋多肉盆栽 DIY</p>
-  <div class="links"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E9%81%9B%E9%81%9B%E4%B8%89%E6%98%9F">導航</a><a class="btn ghost" href="https://fullfenblog.tw/wander-space/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E9%81%9B%E9%81%9B%E4%B8%89%E6%98%9F"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://fullfenblog.tw/wander-space/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>🚕 計程車博物館</h3><span class="when">10:00–17:00</span></div>
-  <div class="where">蘇澳鎮中山路二段 162 巷 2 號｜大人 $200、3 歲以上 $150</div>
+<div class="card c-rain">
+  <div class="top"><h3>計程車博物館</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>10:00–17:00</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>蘇澳鎮中山路二段 162 巷 2 號｜大人 $200、3 歲以上 $150</div>
   <p class="note"><span class="badge b-in">室內</span><span class="badge b-free">免費停車</span>下蘇澳交流道即達，含碰碰車</p>
-  <div class="links"><a class="btn" href="tel:039908088">📞 03-990-8088</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E8%A8%88%E7%A8%8B%E8%BB%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E8%98%87%E6%BE%B3">導航</a><a class="btn ghost" href="https://fullfenblog.tw/taximuseum/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-tel" href="tel:039908088"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.2l1.6 4.2-2 1.3a11 11 0 0 0 6.7 6.7l1.3-2 4.2 1.6V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>03-990-8088</span></a><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E8%A8%88%E7%A8%8B%E8%BB%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E8%98%87%E6%BE%B3"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://fullfenblog.tw/taximuseum/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 
-<div class="card">
-  <div class="top"><h3>🐟 大鯖魚夢工廠</h3><span class="when">10:00–17:00</span></div>
-  <div class="where">蘇澳鎮大圳路 118 號｜免門票</div>
+<div class="card c-rain">
+  <div class="top"><h3>大鯖魚夢工廠</h3><span class="when"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>10:00–17:00</span></div>
+  <div class="where"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>蘇澳鎮大圳路 118 號｜免門票</div>
   <p class="note"><span class="badge b-in">室內</span><span class="badge b-free">免費停車</span>互動展區，好買伴手禮</p>
-  <div class="links"><a class="btn" href="tel:039904111">📞 03-990-4111</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%AF%96%E9%AD%9A%E5%A4%A2%E5%B7%A5%E5%BB%A0">導航</a><a class="btn ghost" href="https://bjsmile.tw/da-mackerel/" target="_blank" rel="noopener noreferrer">看畫面</a></div>
+  <div class="links"><a class="btn b-tel" href="tel:039904111"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.2l1.6 4.2-2 1.3a11 11 0 0 0 6.7 6.7l1.3-2 4.2 1.6V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>03-990-4111</span></a><a class="btn b-nav" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%AF%96%E9%AD%9A%E5%A4%A2%E5%B7%A5%E5%BB%A0"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3.5 10.4l7.3 2.8 2.8 7.3z"/><path d="m10.8 13.2 4.4-4.4"/></svg><span>導航</span></a><a class="btn b-view" href="https://bjsmile.tw/da-mackerel/" target="_blank" rel="noopener noreferrer"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="m21 16-5-5-8.5 8"/></svg><span>看畫面</span></a></div>
 </div>
 </section>
 
 <section data-s="check">
-<h2>✅ 行前檢查表</h2>
-<div class="card" id="checks">
-  <label class="chk"><input type="checkbox" data-k="dinner"><span>預約 1/9 晚間朝晴庭（03-996-6600 轉 1161，雙人分享餐＋5 歲共鍋）</span></label>
-  <label class="chk"><input type="checkbox" data-k="cash"><span>帶現金（香雞城只收現金）</span></label>
-  <label class="chk"><input type="checkbox" data-k="j1772"><span>帶 J1772 充電轉接頭（飯店 B1 慢充）</span></label>
-  <label class="chk"><input type="checkbox" data-k="swim"><span>帶泳衣泳帽（川原天幕泳池）</span></label>
-  <label class="chk"><input type="checkbox" data-k="ocard"><span>確認 Ocard 會員券（雙人分享餐憑證＋黑卡延退券）</span></label>
+<h2 class="sec sec-check"><span class="sec-ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span>行前檢查表</span></h2>
+<div class="card checklist" id="checks">
+  <label class="chk"><input type="checkbox" data-k="dinner"><i class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>預約 1/9 晚間朝晴庭（03-996-6600 轉 1161，雙人分享餐＋5 歲共鍋）</span></label>
+  <label class="chk"><input type="checkbox" data-k="cash"><i class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>帶現金（香雞城只收現金）</span></label>
+  <label class="chk"><input type="checkbox" data-k="j1772"><i class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>帶 J1772 充電轉接頭（飯店 B1 慢充）</span></label>
+  <label class="chk"><input type="checkbox" data-k="swim"><i class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>帶泳衣泳帽（川原天幕泳池）</span></label>
+  <label class="chk"><input type="checkbox" data-k="ocard"><i class="box"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><span>確認 Ocard 會員券（雙人分享餐憑證＋黑卡延退券）</span></label>
 </div>
 </section>
 
