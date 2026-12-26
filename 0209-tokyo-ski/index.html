@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E2238">
+<title>東京＋越後湯澤 滑雪親子遊 2027/2/9–2/14（2 大 1 小）</title>
+<meta name="description" content="2027/2/9–2/14 東京＋越後湯澤滑雪親子遊，2 大 1 小。點卡片看每天細節。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="東京＋越後湯澤 滑雪親子遊 2027/2/9–2/14">
+<meta property="og:description" content="2 大 1 小｜東京・日比谷＋越後湯澤滑雪與溫泉">
+<meta property="og:url" content="https://igs-shawncheng.github.io/trips/0209-tokyo-ski/">
+<meta property="og:image" content="https://igs-shawncheng.github.io/trips/0209-tokyo-ski/img/joetsu-kokusai.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0E2238;--night2:#173A5C;--ice:#DCEBF7;--snow:#F7FAFD;--card:#FFFFFF;
+  --ink:#16283A;--mute:#64778A;--line:#E3ECF4;
+  --steam:#D98A5B;--steam2:#F2C9A8;
+  --ok:#2E8B6A;--pick:#2F6FB5;--tent:#C27A2C;--no:#7A8794;--plan:#8A6FB0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:"Noto Sans TC",-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;color:var(--ink);font-size:16px;line-height:1.6;background:var(--snow);
+  background-image:
+    radial-gradient(120% 55% at 100% 0%,rgba(120,170,215,.28),transparent 60%),
+    radial-gradient(90% 45% at 0% 40%,rgba(217,138,91,.12),transparent 60%),
+    radial-gradient(80% 40% at 90% 100%,rgba(23,58,92,.10),transparent 60%),
+    linear-gradient(180deg,#EEF5FB 0%,#F7FAFD 45%,#F3F0EC 100%);
+  background-attachment:fixed}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:14px 14px 40px}
+
+/* ---------- landing ---------- */
+.top{position:relative;overflow:hidden;border-radius:24px;padding:20px 20px 18px;color:#F4F8FC;margin-bottom:12px;
+  background:radial-gradient(300px 160px at 90% -20%,rgba(242,201,168,.35),transparent 70%),linear-gradient(150deg,#0B1C30 0%,#14314F 55%,#1F4A70 100%);
+  box-shadow:0 16px 36px -18px rgba(14,34,56,.6)}
+.top .snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.9}
+.top .in{position:relative}
+.top .kicker{font-size:12px;letter-spacing:.18em;color:#F2C9A8;font-weight:500}
+.top h1{font-family:"Noto Serif TC","Songti TC",serif;font-size:24px;line-height:1.35;letter-spacing:.03em;margin-top:4px}
+.top .sub{font-size:13.5px;color:rgba(244,248,252,.8);margin-top:4px;letter-spacing:.04em}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;display:block;overflow:hidden;border-radius:20px;min-height:132px;text-decoration:none;color:#fff;
+  box-shadow:0 10px 24px -14px rgba(14,34,56,.55),0 1px 2px rgba(14,34,56,.08);isolation:isolate;
+  transition:transform .15s ease}
+.tile:active{transform:scale(.985)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.tile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,20,34,.05) 0%,rgba(8,20,34,.25) 45%,rgba(8,20,34,.82) 100%)}
+.tile .txt{position:absolute;left:14px;right:12px;bottom:12px}
+.tile .d{display:block;font-family:"Noto Serif TC","Songti TC",serif;font-weight:700;font-size:21px;line-height:1.15;letter-spacing:.02em;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.tile .w{display:block;font-size:14px;font-weight:500;margin-top:3px;color:rgba(255,255,255,.92);letter-spacing:.03em}
+.tile .chip{position:absolute;top:10px;right:10px}
+
+/* illustrated tiles */
+.ill{background:linear-gradient(150deg,#1B3F63,#2E6494 60%,#6E9CC2)}
+.ill.warm{background:radial-gradient(160px 120px at 80% 10%,rgba(242,201,168,.55),transparent 70%),linear-gradient(150deg,#23405C,#3C6486 55%,#B98563)}
+.ill.city{background:radial-gradient(180px 120px at 15% 0%,rgba(255,255,255,.25),transparent 70%),linear-gradient(150deg,#16314E,#2B5278 60%,#4F7DA3)}
+.ill .ico{position:absolute;right:-6px;top:14px;width:92px;height:92px;opacity:.28;color:#fff}
+.ill .ico svg{width:100%;height:100%}
+
+/* hero tile */
+.hero{grid-column:1 / -1;min-height:270px;border-radius:24px}
+.hero .txt{left:18px;bottom:16px}
+.hero .d{font-size:30px}
+.hero .w{font-size:17px;margin-top:5px}
+.hero .star{position:absolute;top:12px;left:14px;font-size:12px;letter-spacing:.14em;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.hero:after{background:linear-gradient(180deg,rgba(8,20,34,0) 20%,rgba(8,20,34,.25) 55%,rgba(8,20,34,.85) 100%)}
+
+.chip{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:99px;color:#fff;line-height:1.5;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.c-ok{background:linear-gradient(160deg,#3AA37E,var(--ok))}
+.c-pick{background:linear-gradient(160deg,#4A8AD0,var(--pick))}
+.c-tent{background:linear-gradient(160deg,#DB9446,var(--tent))}
+.c-no{background:linear-gradient(160deg,#95A1AD,var(--no))}
+.c-plan{background:linear-gradient(160deg,#A38CC6,var(--plan))}
+
+.hint{text-align:center;font-size:12.5px;color:var(--mute);margin-top:14px;letter-spacing:.06em}
+
+/* ---------- detail ---------- */
+.detail{display:none}
+body.detail-open #landing{display:none}
+body.detail-open .detail.on{display:block}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;margin:-14px -14px 12px;padding:12px 14px;
+  background:rgba(247,250,253,.78);-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid rgba(227,236,244,.9)}
+.back{display:inline-flex;align-items:center;gap:4px;text-decoration:none;font-size:14.5px;font-weight:700;color:var(--night2);padding:7px 13px 7px 9px;border-radius:99px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 8px rgba(14,34,56,.06)}
+.back svg{width:18px;height:18px}
+.bar .bt{font-size:14px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.dhero{position:relative;overflow:hidden;border-radius:22px;min-height:190px;color:#fff;margin-bottom:12px;box-shadow:0 14px 30px -16px rgba(14,34,56,.55);isolation:isolate}
+.dhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.dhero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,20,34,.05),rgba(8,20,34,.78))}
+.dhero .txt{position:absolute;left:18px;right:16px;bottom:14px}
+.dhero .d{font-family:"Noto Serif TC","Songti TC",serif;font-size:26px;font-weight:700;line-height:1.2}
+.dhero .w{font-size:15px;margin-top:3px;color:rgba(255,255,255,.92)}
+.dhero .chip{position:absolute;top:12px;right:12px}
+.credit{font-size:11px;color:var(--mute);margin:-6px 4px 12px;text-align:right}
+.credit a{color:var(--mute)}
+
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:10px;box-shadow:0 6px 18px rgba(14,34,56,.05)}
+.card h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:18px;color:var(--night2);display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;letter-spacing:.02em}
+.card h2 .chip{font-family:"Noto Sans TC",sans-serif}
+.card h3{font-size:14px;color:var(--steam);letter-spacing:.1em;margin:10px 0 4px;font-weight:700}
+.card ul{list-style:none}
+.card li{position:relative;padding-left:16px;font-size:15px;margin:3px 0}
+.card li:before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:linear-gradient(160deg,#7FB0D8,#2E6494)}
+.card.onsen li:before{background:linear-gradient(160deg,var(--steam2),var(--steam))}
+.card li b{color:var(--night)}
+.src{font-size:12px;color:var(--mute);margin-top:6px}
+.rec{display:inline-block;font-size:11.5px;font-weight:700;color:#fff;background:linear-gradient(160deg,#DB9446,var(--tent));border-radius:6px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.price{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.price:last-of-type{border-bottom:0}
+.price .v{font-weight:700;color:var(--night);white-space:nowrap;font-variant-numeric:tabular-nums}
+.total{margin-top:8px;border-radius:14px;padding:10px 14px;display:flex;justify-content:space-between;align-items:baseline;
+  background:linear-gradient(135deg,#12304E,#1F4A70 60%,#2E6494);color:#fff}
+.total .v{font-size:20px;font-weight:900;letter-spacing:.02em}
+.note{font-size:13.5px;color:#4B5E70;background:linear-gradient(135deg,#FBF4EC,#F6EBDD);border:1px solid #EEDCC8;border-radius:12px;padding:8px 12px;margin-top:8px}
+
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:14px;font-weight:700;border-radius:99px;padding:8px 14px;color:#fff;
+  background:linear-gradient(160deg,#2B5278,#14314F);box-shadow:0 4px 12px rgba(20,49,79,.22)}
+.btn.alt{background:#fff;color:var(--night2);border:1px solid #CFDDEA;box-shadow:none}
+.btn svg{width:15px;height:15px}
+
+.cmp .price span:first-child small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.pager a{flex:1;text-align:center;text-decoration:none;font-size:14px;font-weight:700;color:var(--night2);background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 8px}
+.pager a.next{background:linear-gradient(160deg,#2B5278,#14314F);color:#fff;border-color:transparent}
+
+footer{margin-top:22px;font-size:12px;color:var(--mute);text-align:center;line-height:1.7}
+footer .st{font-size:13px;color:#4B5E70;font-weight:500}
+footer details{margin-top:6px}
+footer summary{cursor:pointer}
+</style>
+</head>
+<body>
+
+<!-- ======================= LEVEL 1 ======================= -->
+<main id="landing" class="wrap">
+  <header class="top">
+    <svg class="snow" viewBox="0 0 560 120" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="#fff" opacity=".55"><circle cx="40" cy="22" r="2"/><circle cx="120" cy="60" r="1.5"/><circle cx="210" cy="18" r="1.8"/><circle cx="300" cy="70" r="2.2"/><circle cx="380" cy="30" r="1.4"/><circle cx="470" cy="80" r="2"/><circle cx="520" cy="20" r="1.6"/><circle cx="80" cy="95" r="1.6"/><circle cx="250" cy="100" r="1.4"/><circle cx="440" cy="12" r="1.8"/></g>
+      <path d="M0 104 C 90 84, 170 116, 280 98 S 470 84, 560 102 L560 120 L0 120Z" fill="#fff" opacity=".08"/>
+    </svg>
+    <div class="in">
+      <div class="kicker">2027 · 2/9 – 2/14 · 2 大 1 小</div>
+      <h1>東京＋越後湯澤<br>滑雪親子遊</h1>
+      <div class="sub">點卡片看細節</div>
+    </div>
+  </header>
+
+  <div class="grid">
+    <a class="tile hero" href="#ski">
+      <img src="img/joetsu-kokusai.jpg" alt="上越國際滑雪場飯店前的雪景" width="1200" height="900">
+      <span class="star">★ 滑雪主軸</span>
+      <span class="chip c-tent">暫定</span>
+      <span class="txt"><span class="d">2/11–2/12</span><span class="w">越後湯澤 滑雪＋溫泉</span></span>
+    </a>
+
+    <a class="tile" href="#d0209f">
+      <img src="img/narita.jpg" alt="成田機場停機坪上的飛機" width="1100" height="733" loading="lazy">
+      <span class="chip c-ok">已訂</span>
+      <span class="txt"><span class="d">2/9</span><span class="w">飛東京</span></span>
+    </a>
+
+    <a class="tile" href="#d0209h">
+      <img src="img/hibiya.jpg" alt="冬天的日比谷公園" width="1100" height="722" loading="lazy">
+      <span class="chip c-pick">已選定</span>
+      <span class="txt"><span class="d">2/9–2/11</span><span class="w">日比谷美居</span></span>
+    </a>
+
+    <a class="tile ill city" href="#d0210">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l4-2v14"/><path d="M9 21V4l6 3v14"/><path d="M15 21v-9l4 2v7"/><path d="M11.5 9h1M11.5 12h1M11.5 15h1"/></svg></span>
+      <span class="chip c-plan">未排</span>
+      <span class="txt"><span class="d">2/10</span><span class="w">東京自由行</span></span>
+    </a>
+
+    <a class="tile ill warm" href="#d0212h">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7"/><path d="M3 15h18"/><path d="M6 9V7h5v2"/><path d="M3 21v-3M21 21v-3"/></svg></span>
+      <span class="chip c-no">未訂</span>
+      <span class="txt"><span class="d">2/12–2/14</span><span class="w">日比谷美居</span></span>
+    </a>
+
+    <a class="tile" href="#d0213">
+      <img src="img/tokyo-winter.jpg" alt="冬天晴空下的東京晴空塔" width="1100" height="620" loading="lazy">
+      <span class="chip c-plan">未排</span>
+      <span class="txt"><span class="d">2/13</span><span class="w">東京自由行</span></span>
+    </a>
+
+    <a class="tile" href="#d0214">
+      <img src="img/narita.jpg" alt="成田機場停機坪上的飛機" width="1100" height="733" loading="lazy" style="object-position:70% 50%">
+      <span class="chip c-ok">已訂</span>
+      <span class="txt"><span class="d">2/14</span><span class="w">回台灣</span></span>
+    </a>
+  </div>
+
+  <footer>
+    <div class="st">給朋友參考的草稿，部分尚未訂房，價格與房況以預訂當下為準。</div>
+    資料查詢日：2026/12/26｜來源：樂天旅遊、上越國際滑雪場官網、asoview、ファミスキ.jp
+    <details><summary>照片來源（Wikimedia Commons）</summary>
+      上越國際滑雪場飯店前：Najirane-n，CC BY-SA 4.0<br>
+      成田機場：Marek Ślusarczyk，CC BY 3.0<br>
+      日比谷公園（冬）：Kakidai，CC BY-SA 3.0<br>
+      東京晴空塔（冬）：VaneTrz20，CC0<br>
+      上越新幹線 E7 系：Toki200，CC BY-SA 4.0<br>
+      湯澤中里滑雪場：Abasaa，公有領域
+    </details>
+  </footer>
+</main>
+
+<!-- ======================= LEVEL 2 ======================= -->
+<div class="details">
+
+<!-- 2/9 flight -->
+<section class="detail wrap" id="d0209f" data-title="2/9 飛東京">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/9（二）飛東京</span></nav>
+  <div class="dhero"><img src="img/narita.jpg" alt="成田機場停機坪上的飛機"><span class="chip c-ok">已訂</span><div class="txt"><div class="d">2/9（二）</div><div class="w">飛東京</div></div></div>
+  <p class="credit">照片：成田機場，Marek Ślusarczyk，CC BY 3.0</p>
+  <div class="card">
+    <h2>去程機票 <span class="chip c-ok">已訂</span></h2>
+    <ul>
+      <li>華航 <b>CI104</b></li>
+      <li>桃園 <b>12:35</b> → 成田 <b>16:35</b></li>
+      <li>進城：N'EX 或 Skyliner</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>當晚住宿 <span class="chip c-pick">已選定</span></h2>
+    <ul><li>東京日比谷美居，<a href="#d0209h">看住宿細節 ›</a></li></ul>
+  </div>
+  <div class="pager"><span style="flex:1"></span><a class="next" href="#d0209h">下一段：日比谷美居 ›</a></div>
+</section>
+
+<!-- 2/9-2/11 Mercure -->
+<section class="detail wrap" id="d0209h" data-title="2/9–2/11 日比谷美居">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/9–2/11 日比谷美居</span></nav>
+  <div class="dhero"><img src="img/hibiya.jpg" alt="冬天的日比谷公園"><span class="chip c-pick">已選定</span><div class="txt"><div class="d">2/9–2/11</div><div class="w">東京日比谷美居・2 晚</div></div></div>
+  <p class="credit">照片：日比谷公園（冬），Kakidai，CC BY-SA 3.0</p>
+  <div class="card">
+    <h2>東京日比谷美居 <span class="chip c-pick">已選定</span></h2>
+    <ul>
+      <li>2/9–2/11，2 晚，使用 <b>Stay Plus</b></li>
+      <li>含早餐</li>
+      <li>房型：高級雙床房（2 張單人床），約 22㎡</li>
+      <li>此方案<b>不能更改、不能取消</b></li>
+    </ul>
+    <div class="links"><a class="btn" href="https://www.mercure-tokyo-hibiya.com/ja/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>看看實景・飯店官網</a></div>
+  </div>
+  <div class="card">
+    <h2>早餐</h2>
+    <ul>
+      <li>地下一樓法式餐廳 <b>La Scène</b></li>
+      <li>法式半自助，<b>7:00–10:30</b></li>
+      <li>12 歲以下、與大人同床的小孩早餐免費</li>
+    </ul>
+  </div>
+  <div class="pager"><a href="#d0209f">‹ 2/9 飛東京</a><a class="next" href="#d0210">2/10 自由行 ›</a></div>
+</section>
+
+<!-- 2/10 -->
+<section class="detail wrap" id="d0210" data-title="2/10 東京自由行">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/10（三）東京自由行</span></nav>
+  <div class="dhero ill city"><span class="ico" aria-hidden="true" style="position:absolute;right:0;top:10px;width:150px;height:150px;opacity:.25;color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l4-2v14"/><path d="M9 21V4l6 3v14"/><path d="M15 21v-9l4 2v7"/></svg></span><span class="chip c-plan">未排</span><div class="txt"><div class="d">2/10（三）</div><div class="w">東京自由行</div></div></div>
+  <div class="card"><h2>東京自由行，慢慢玩</h2></div>
+  <div class="pager"><a href="#d0209h">‹ 日比谷美居</a><a class="next" href="#ski">滑雪主軸 ›</a></div>
+</section>
+
+<!-- SKI 2/11-2/12 -->
+<section class="detail wrap" id="ski" data-title="2/11–2/12 越後湯澤滑雪＋溫泉">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/11–2/12 越後湯澤滑雪＋溫泉</span></nav>
+  <div class="dhero" style="min-height:230px"><img src="img/joetsu-kokusai.jpg" alt="上越國際滑雪場飯店前的雪景"><span class="chip c-tent">暫定</span><div class="txt"><div class="d">2/11–2/12</div><div class="w">越後湯澤 滑雪＋溫泉</div></div></div>
+  <p class="credit">照片：上越國際滑雪場飯店前，Najirane-n，CC BY-SA 4.0</p>
+
+  <div class="card">
+    <h2>2/11（四）前往雪場</h2>
+    <ul>
+      <li>日本國定假日<b>建國紀念日</b>，雪場人較多</li>
+      <li>早上從東京站搭<b>上越新幹線</b>到越後湯澤，約 75 分鐘</li>
+      <li>越後湯澤站 → 飯店：交通方式待確認</li>
+      <li>大行李寄放日比谷美居（2/12 會回來），請櫃台代為保管</li>
+      <li>下午：玩雪／兒童遊戲區</li>
+    </ul>
+  </div>
+
+  <div class="card onsen">
+    <h2>Green Plaza 上越 <span class="chip c-tent">暫定</span><span class="chip c-no">未訂</span></h2>
+    <ul>
+      <li>ホテルグリーンプラザ上越，新潟縣南魚沼市<b>石打</b></li>
+      <li>就在<b>上越國際滑雪場</b>前面，出門就是雪道</li>
+      <li>不在越後湯澤站旁</li>
+      <li>房型：只剩雙床房（2 張單人床＋沙發床）</li>
+    </ul>
+    <h3>溫泉</h3>
+    <ul>
+      <li>飯店自有天然溫泉<b>樺野沢溫泉</b></li>
+      <li>2 個大浴池、露天風呂、三溫暖</li>
+    </ul>
+    <h3>2/11 一晚・3 人總價（含稅）</h3>
+    <div class="price"><span>含早餐</span><span class="v">¥50,000</span></div>
+    <div class="price"><span>含晚餐自助＋早餐<span class="rec">推薦</span></span><span class="v">¥55,000</span></div>
+    <div class="note">晚餐方案只多 ¥5,000，雪場晚上不用再出門找吃的。</div>
+    <p class="src">樂天旅遊，2026/12/26 查。房況隨時可能變動。</p>
+    <div class="links">
+      <a class="btn" href="https://hotel.travel.rakuten.co.jp/hotelinfo/plan/5410" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>看看實景・樂天旅遊</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>2/12（五）早上滑雪</h2>
+    <ul>
+      <li>平日，人較少，<b>主要滑雪時段</b></li>
+      <li>計畫：<b>1 位大人＋女兒</b>滑雪</li>
+      <li>下午回東京</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>纜車票 <span class="chip c-no">未訂</span></h2>
+    <p class="src" style="margin:0 0 4px">住宿不含纜車票，需另外購買。</p>
+    <h3>1 日券（8:00–17:00）</h3>
+    <div class="price"><span>大人</span><span class="v">¥5,500</span></div>
+    <div class="price"><span>小孩（3 歲～小學生）</span><span class="v">¥3,500</span></div>
+    <h3>1 日券＋夜間（至 21:00）</h3>
+    <div class="price"><span>大人（asoview 網路價 ¥5,500）</span><span class="v">¥5,800</span></div>
+    <div class="price"><span>小孩</span><span class="v">¥3,800</span></div>
+    <h3>下午＋夜間券（13:00–21:00）</h3>
+    <div class="price"><span>大人</span><span class="v">¥4,500</span></div>
+    <div class="price"><span>小孩</span><span class="v">¥2,800</span></div>
+    <div class="note">2 歲以下免費；女兒 5 歲需買兒童票。1 大人＋1 小孩的 1 日券約 <b>¥9,000</b>。</div>
+    <p class="src">上越國際滑雪場官網，2026–27 雪季，2026/12/26 查。</p>
+    <div class="links"><a class="btn alt" href="https://jkokusai.co.jp/ski/lift/" target="_blank" rel="noopener">看看實景・纜車票價</a></div>
+  </div>
+
+  <div class="card">
+    <h2>裝備租借 <span class="chip c-no">未訂</span></h2>
+    <div class="price"><span>滑雪三件組・大人／小孩</span><span class="v">¥5,000／¥3,500</span></div>
+    <div class="price"><span>單板兩件組・大人／小孩</span><span class="v">¥5,000／¥3,500</span></div>
+    <div class="note">1 大人＋1 小孩約 <b>¥8,500</b>。不含雪衣，請在櫃台確認。</div>
+    <p class="src">ファミスキ.jp 上越國際滑雪場頁面，2026/12/26 查。</p>
+    <div class="links"><a class="btn alt" href="https://www.famiski.jp/gelande_guide/jkokusai/" target="_blank" rel="noopener">看看實景・親子滑雪資訊</a></div>
+  </div>
+
+  <div class="card">
+    <h2>兒童玩雪</h2>
+    <ul>
+      <li>雪場有兒童遊戲區（キッズパラダイス／キッズパーク），每位小孩約 <b>¥500</b></li>
+      <li>如果只玩雪、不上纜車，兒童遊戲區就夠了</li>
+    </ul>
+    <p class="src">2026/12/26 查。</p>
+  </div>
+
+  <div class="card">
+    <h2>住宿＋滑雪 估算</h2>
+    <div class="price"><span>飯店（含晚餐＋早餐）</span><span class="v">¥55,000</span></div>
+    <div class="price"><span>纜車票（1 大人＋1 小孩）</span><span class="v">約 ¥9,000</span></div>
+    <div class="price"><span>裝備租借（1 大人＋1 小孩）</span><span class="v">約 ¥8,500</span></div>
+    <div class="total"><span>合計（估算）</span><span class="v">約 ¥72,500</span></div>
+  </div>
+
+  <div class="card cmp">
+    <h2>其他雪場住宿比較</h2>
+    <p class="src" style="margin:0 0 4px">2/11 一晚・3 人總價，2026/12/26 查</p>
+    <div class="price"><span>輕井澤王子飯店西館<small>雪場與 Outlet 旁，無溫泉</small></span><span class="v">約 NT$16,399</span></div>
+    <div class="price"><span>The Prince Karuizawa</span><span class="v">約 NT$14,449</span></div>
+    <div class="price"><span>Hotel Indigo Karuizawa<small>離雪場約 2 公里</small></span><span class="v">約 NT$12,600</span></div>
+    <div class="price"><span>the Kinta Naeba</span><span class="v">約 NT$15,564</span></div>
+    <div class="price"><span>湯沢パークホテル<small>含早餐＋纜車票</small></span><span class="v">¥72,000</span></div>
+    <div class="price"><span>苗場王子大飯店<small>含早餐</small></span><span class="v">¥90,199</span></div>
+    <div class="price"><span>舞子高原ホテル</span><span class="v">已訂滿</span></div>
+    <div class="price"><span>NASPA ニューオータニ</span><span class="v">已訂滿</span></div>
+  </div>
+
+  <div class="pager"><a href="#d0210">‹ 2/10 自由行</a><a class="next" href="#d0212h">2/12 回東京 ›</a></div>
+</section>
+
+<!-- 2/12-2/14 Mercure -->
+<section class="detail wrap" id="d0212h" data-title="2/12–2/14 日比谷美居">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/12–2/14 日比谷美居</span></nav>
+  <div class="dhero ill warm"><span class="ico" aria-hidden="true" style="position:absolute;right:4px;top:14px;width:140px;height:140px;opacity:.28;color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7"/><path d="M3 15h18"/><path d="M6 9V7h5v2"/></svg></span><span class="chip c-no">未訂</span><div class="txt"><div class="d">2/12–2/14</div><div class="w">東京日比谷美居・2 晚</div></div></div>
+  <div class="card">
+    <h2>東京日比谷美居 <span class="chip c-no">未訂</span></h2>
+    <ul>
+      <li>2/12 下午從雪場回東京後入住</li>
+      <li>2/12–2/14，2 晚</li>
+      <li>預計使用第二張 <b>Stay Plus</b></li>
+    </ul>
+    <div class="links"><a class="btn" href="https://www.mercure-tokyo-hibiya.com/ja/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>看看實景・飯店官網</a></div>
+  </div>
+  <div class="pager"><a href="#ski">‹ 滑雪主軸</a><a class="next" href="#d0213">2/13 自由行 ›</a></div>
+</section>
+
+<!-- 2/13 -->
+<section class="detail wrap" id="d0213" data-title="2/13 東京自由行">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/13（六）東京自由行</span></nav>
+  <div class="dhero"><img src="img/tokyo-winter.jpg" alt="冬天晴空下的東京晴空塔"><span class="chip c-plan">未排</span><div class="txt"><div class="d">2/13（六）</div><div class="w">東京自由行</div></div></div>
+  <p class="credit">照片：東京晴空塔（冬），VaneTrz20，CC0</p>
+  <div class="card"><h2>東京自由行，慢慢玩</h2></div>
+  <div class="pager"><a href="#d0212h">‹ 日比谷美居</a><a class="next" href="#d0214">2/14 回台灣 ›</a></div>
+</section>
+
+<!-- 2/14 -->
+<section class="detail wrap" id="d0214" data-title="2/14 回台灣">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/14（日）回台灣</span></nav>
+  <div class="dhero"><img src="img/narita.jpg" alt="成田機場停機坪上的飛機" style="object-position:70% 50%"><span class="chip c-ok">已訂</span><div class="txt"><div class="d">2/14（日）</div><div class="w">回台灣</div></div></div>
+  <p class="credit">照片：成田機場，Marek Ślusarczyk，CC BY 3.0</p>
+  <div class="card">
+    <h2>回程機票 <span class="chip c-ok">已訂</span></h2>
+    <ul><li>成田 <b>14:35</b> → 桃園 <b>17:45</b></li></ul>
+  </div>
+  <div class="pager"><a href="#d0213">‹ 2/13 自由行</a><a class="next" href="#">回行程總覽</a></div>
+</section>
+
+</div>
+
+<script>
+(function(){
+  var ids = ['d0209f','d0209h','d0210','ski','d0212h','d0213','d0214'];
+  function route(){
+    var h = (location.hash || '').replace('#','');
+    var open = ids.indexOf(h) >= 0;
+    document.body.classList.toggle('detail-open', open);
+    document.querySelectorAll('.detail').forEach(function(s){ s.classList.toggle('on', s.id === h); });
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>
