@@ -149,6 +149,13 @@ footer summary{cursor:pointer}
 #ski .tl .t{color:var(--steam);font-weight:700;font-size:14px}
 #ski .price small{display:block;font-size:12px;color:var(--mute);font-weight:400}
 #ski .hero-note{font-size:13px;color:var(--mute)}
+#ski .baths{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 6px}
+#ski .baths figure{min-width:0;overflow:hidden;border:1px solid #EEDCC8;border-radius:14px;background:#fff}
+#ski .baths figure a{display:block}
+#ski .baths img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+#ski .baths figcaption{padding:8px 9px 9px}
+#ski .baths figcaption b{display:block;font-size:13.5px;line-height:1.4;color:var(--night2)}
+#ski .baths figcaption span{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:var(--mute)}
 </style>
 </head>
 <body>
@@ -216,7 +223,7 @@ footer summary{cursor:pointer}
     <div class="st">給朋友參考的行程，5 晚住宿皆已訂妥；其他費用以現場為準。</div>
     NASPA 資訊：2026/12/28 官網查證
     <details><summary>照片來源</summary>
-      NASPA 新大谷：NASPA 新大谷官網<br>
+      NASPA 新大谷及私人湯屋：NASPA 新大谷官網<br>
       成田機場：Marek Ślusarczyk，CC BY 3.0<br>
       日比谷公園（冬）：Kakidai，CC BY-SA 3.0<br>
       東京晴空塔（冬）：VaneTrz20，CC0<br>
@@ -376,10 +383,21 @@ footer summary{cursor:pointer}
     <summary><h2>溫泉</h2></summary>
     <ul>
       <li><b>大浴場</b>：5 歲不限男女湯，由任一家長陪同</li>
-      <li><b>私人湯屋（貸切風呂）</b>：<b>2027/1/28</b> 開放 2/11 線上預約</li>
     </ul>
-    <div class="price"><span>私人湯屋・2/11 假日</span><span class="v">¥6,000／時</span></div>
-    <div class="price"><span>私人湯屋・2/12 平日上午</span><span class="v">¥4,500／時</span></div>
+    <h3>私人湯屋（貸切風呂）</h3>
+    <div class="baths">
+      <figure>
+        <a href="img/naspa-uono.jpg" target="_blank" rel="noopener" aria-label="放大查看魚野の湯（和風）"><img src="img/naspa-uono.jpg" alt="NASPA 新大谷私人湯屋：魚野の湯（和風）" width="1200" height="800" loading="lazy"></a>
+        <figcaption><b>魚野の湯（和風）</b><span>晚間 17:00–22:30<br>共 4 場，每場 1 小時</span></figcaption>
+      </figure>
+      <figure>
+        <a href="img/naspa-omine.jpg" target="_blank" rel="noopener" aria-label="放大查看大峰の湯（洋風）"><img src="img/naspa-omine.jpg" alt="NASPA 新大谷私人湯屋：大峰の湯（洋風）" width="1200" height="800" loading="lazy"></a>
+        <figcaption><b>大峰の湯（洋風）</b><span>晚間 17:20–22:50<br>共 4 場，每場 1 小時</span></figcaption>
+      </figure>
+    </div>
+    <div class="price"><span>2/11 假日</span><span class="v">¥6,000／時</span></div>
+    <div class="price"><span>2/12 平日上午</span><span class="v">¥4,500／時</span></div>
+    <div class="note"><b>2027/1/28</b> 開放 2/11 線上預約</div>
     <p class="src">2026/12/28 官網查證</p>
     <div class="links"><a class="btn alt" href="https://www.naspa.co.jp/poolspa/spa/" target="_blank" rel="noopener">看看實景・溫泉與預約</a></div>
   </details>
