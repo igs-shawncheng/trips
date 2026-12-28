@@ -136,15 +136,15 @@ footer details{margin-top:6px}
 footer summary{cursor:pointer}
 
 #ski .more{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
-#ski .card>summary,#ski .more>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
-#ski summary::-webkit-details-marker{display:none}
-#ski summary:after{content:"＋";flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--ice);color:var(--night2);font-size:15px;font-weight:500}
-#ski details[open]>summary:after{content:"－"}
+#ski .card>summary,#ski .more>summary,.todo.card>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#ski summary::-webkit-details-marker,.todo summary::-webkit-details-marker{display:none}
+#ski summary:after,.todo summary:after{content:"＋";flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--ice);color:var(--night2);font-size:15px;font-weight:500}
+#ski details[open]>summary:after,.todo[open]>summary:after{content:"－"}
 #ski .more>summary{font-size:14px;font-weight:700;color:var(--pick)}
-#ski details[open]>summary{margin-bottom:8px}
-#ski .card>summary h2{margin:0}
-#ski .fold{padding:12px 16px}
-#ski .fold.warmcard{background:linear-gradient(135deg,#fff,#fff8f1)}
+#ski details[open]>summary,.todo[open]>summary{margin-bottom:8px}
+#ski .card>summary h2,.todo.card>summary h2{margin:0}
+#ski .fold,.todo.fold{padding:12px 16px}
+#ski .fold.warmcard,.todo.fold.warmcard{background:linear-gradient(135deg,#fff,#fff8f1)}
 #ski .tl{display:grid;grid-template-columns:44px 1fr;gap:6px 10px;font-size:15px}
 #ski .tl .t{color:var(--steam);font-weight:700;font-size:14px}
 #ski .price small{display:block;font-size:12px;color:var(--mute);font-weight:400}
@@ -156,6 +156,14 @@ footer summary{cursor:pointer}
 #ski .baths figcaption{padding:8px 9px 9px}
 #ski .baths figcaption b{display:block;font-size:13.5px;line-height:1.4;color:var(--night2)}
 #ski .baths figcaption span{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:var(--mute)}
+.todo{margin-top:12px;background:linear-gradient(135deg,#fff,#f5f9fd)}
+.todo .tasks li{display:grid;grid-template-columns:76px 1fr;gap:8px;align-items:start;padding:10px 0;margin:0;border-bottom:1px dashed var(--line)}
+.todo .tasks li:last-child{border-bottom:0;padding-bottom:0}
+.todo .tasks li:before{display:none}
+.todo .tasks .chip{justify-self:start;font-size:11.5px;padding:2px 7px;white-space:nowrap;box-shadow:none;letter-spacing:0}
+.todo .tasks a{color:var(--pick)}
+.todo .tasks .done{color:var(--mute)}
+#ski .fold summary h2 .chip{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -219,6 +227,16 @@ footer summary{cursor:pointer}
     </a>
   </div>
 
+  <details class="card fold todo">
+    <summary><h2>行前待辦 <span class="chip c-tent">3 項待辦</span></h2></summary>
+    <ul class="tasks">
+      <li><span class="chip c-tent">尚未預約</span><div>LINE <a href="https://lin.ee/yoT9pRK" target="_blank" rel="noopener"><b>@455doelv</b></a> 詢問 2/11 下午或 2/12 上午雙板中文女教練</div></li>
+      <li><span class="chip c-tent">待辦</span><div><b>1/28</b> 搶 NASPA 私人湯屋＋訂中信機場接送</div></li>
+      <li><span class="chip c-tent">待確認</span><div>等 NASPA 飯店回信確認訂房／免費纜車券</div></li>
+      <li class="done"><span class="chip c-ok">已確認</span><div>✅ 日比谷美居已回信確認：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取。去越後湯澤搭新幹線只要帶輕裝過夜包。<span class="src" style="display:block">2026/12/28 飯店回信確認</span></div></li>
+    </ul>
+  </details>
+
   <footer>
     <div class="st">給朋友參考的行程，5 晚住宿皆已訂妥；其他費用以現場為準。</div>
     NASPA 資訊：2026/12/28 官網查證
@@ -272,6 +290,14 @@ footer summary{cursor:pointer}
     <div class="links"><a class="btn" href="https://www.mercure-tokyo-hibiya.com/ja/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>看看實景・飯店官網</a></div>
   </div>
   <div class="card">
+    <h2>跨夜寄放行李 <span class="chip c-ok">已確認</span></h2>
+    <ul>
+      <li>✅ 日比谷美居已回信確認：<b>2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取</b></li>
+      <li>去越後湯澤搭新幹線，只要帶<b>輕裝過夜包</b></li>
+    </ul>
+    <p class="src">2026/12/28 飯店回信確認</p>
+  </div>
+  <div class="card">
     <h2>早餐</h2>
     <ul>
       <li>地下一樓法式餐廳 <b>La Scène</b></li>
@@ -312,15 +338,16 @@ footer summary{cursor:pointer}
   <div class="card">
     <h2>2/11（四）東京 → NASPA 新大谷</h2>
     <div class="tl">
+      <div class="t">出發</div><div>大行李寄放日比谷美居 ✅<br>搭新幹線只帶<b>輕裝過夜包</b></div>
       <div class="t">上午</div><div>東京站 → 越後湯澤<br><b>上越新幹線</b>約 80 分鐘</div>
       <div class="t">抵達</div><div>搭<b>免費藍色接駁車</b>約 3 分鐘<br>到飯店先寄放行李</div>
       <div class="t">下午</div><div>滑雪、Kids Garden 玩雪<br>或搭湯澤高原纜車看雪景</div>
       <div class="t">晚上</div><div>15:00 後入住，晚餐、泡湯</div>
     </div>
-    <details class="more"><summary>交通與纜車備案</summary>
+    <details class="more"><summary>行李、交通與纜車備案</summary>
       <ul>
         <li>2/11 是日本國定假日<b>建國紀念日</b>，雪場人較多</li>
-        <li>大行李可先請日比谷美居櫃台保管，2/12 回東京再取</li>
+        <li>✅ <b>日比谷美居已回信確認</b>：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取（2026/12/28 飯店回信確認）</li>
         <li>新幹線不需 JR Pass，單買來回約 <b>¥12,740–¥14,600</b>；5 歲不佔位免費</li>
         <li>車站到飯店一路上坡，建議搭接駁車；4 大雪場共通巴士本季起收費</li>
         <li><b>湯澤高原纜車</b>：搭免費接駁回越後湯澤站，再步行約 7 分鐘，密閉式大車廂可看雪景</li>
@@ -350,18 +377,46 @@ footer summary{cursor:pointer}
       <li><b>NASPA Ski Garden</b>：純雙板雪場，<b>禁止單板</b></li>
       <li>房客入住期間免費搭乘雙板纜車；此訂房方案是否適用，<b>已詢問飯店，待確認</b></li>
     </ul>
-    <h3>館內租借・大廳層 8:00–17:15</h3>
-    <div class="price"><span>雙板雪具組・全日<small>大人／小孩，住客價 8:30–17:00</small></span><span class="v">¥5,500／¥4,500</span></div>
-    <div class="price"><span>雪衣褲組・全日<small>大人／小孩，住客價 8:30–17:00</small></span><span class="v">¥5,500／¥4,500</span></div>
-    <div class="price"><span>半日・每組<small>雪具或雪衣褲，大人／小孩</small></span><span class="v">¥5,000／¥4,000</span></div>
-    <h3>Kids Garden 兒童玩雪區・9:30–16:00</h3>
-    <div class="price"><span>1 日券／3.5 小時券<small>2 歲以上，大人小孩同價</small></span><span class="v">¥2,500／¥2,000</span></div>
-    <div class="note">玩雪區需另購票，5 歲須由付費家長陪同；使用園區提供的雪盆。</div>
+    <h3>不滑雪也能玩・免費</h3>
+    <ul>
+      <li>可免費走出飯店到<b>雪場底座</b>，陪看上課、拍照，或去雪場餐廳</li>
+      <li>Log Center 旁的<b>「雪あそび広場」</b>可免費堆雪人</li>
+      <li>不滑雪者僅限<b>雪場底座與玩雪區</b>，請勿進入滑行雪道</li>
+    </ul>
+    <h3>Pingu Kids Garden 雪盆區・9:30–16:00</h3>
+    <div class="price"><span>3.5 小時券／1 日券<small>圍起來的雪盆區<br>2 歲以上，大人小孩同價</small></span><span class="v">¥2,000／¥2,500</span></div>
+    <div class="note">需另購門票，不能用纜車券；未就學兒童須由已購票的大人陪同。</div>
+    <h3>免搭纜車的雪地體驗・3 歲以上</h3>
+    <div class="price"><span>夜間雪地履帶車上山頂<small>5 人座，約 30 分鐘，18:00–20:45<br>須於前一日 15:00 前預約</small></span><span class="v">¥13,000／組</span></div>
+    <div class="price"><span>雪上橡皮艇<small>大人／3–11 歲</small></span><span class="v">¥1,500／¥1,000</span></div>
+    <div class="price"><span>親子雪上摩托車<small>2 人</small></span><span class="v">¥2,000</span></div>
     <p class="src">2026/12/28 官網查證</p>
     <div class="links">
-      <a class="btn" href="https://www.naspa.co.jp/ski/" target="_blank" rel="noopener">看看實景・NASPA 雪場</a>
-      <a class="btn alt" href="https://www.naspa.co.jp/ski/rental/" target="_blank" rel="noopener">租借</a>
-      <a class="btn alt" href="https://www.naspa.co.jp/ski/snowplay/" target="_blank" rel="noopener">看看實景・玩雪區</a>
+      <a class="btn" href="https://www.naspa.co.jp/ski/snowplay/" target="_blank" rel="noopener">看看實景・玩雪與雪地體驗</a>
+      <a class="btn alt" href="https://www.naspa.co.jp/ski/" target="_blank" rel="noopener">看看實景・NASPA 雪場</a>
+    </div>
+    <details class="more"><summary>館內租借・大廳層 8:00–17:15</summary>
+      <div class="price"><span>雙板雪具組・全日<small>大人／小孩，住客價 8:30–17:00</small></span><span class="v">¥5,500／¥4,500</span></div>
+      <div class="price"><span>雪衣褲組・全日<small>大人／小孩，住客價 8:30–17:00</small></span><span class="v">¥5,500／¥4,500</span></div>
+      <div class="price"><span>半日・每組<small>雪具或雪衣褲，大人／小孩</small></span><span class="v">¥5,000／¥4,000</span></div>
+      <p class="src">2026/12/28 官網查證</p>
+      <div class="links"><a class="btn alt" href="https://www.naspa.co.jp/ski/rental/" target="_blank" rel="noopener">租借</a></div>
+    </details>
+  </details>
+
+  <details class="card fold">
+    <summary><h2>雙板中文私人課 <span class="chip c-tent">待洽詢</span></h2></summary>
+    <ul>
+      <li>NASPA <b>禁止未許可的外部教練</b>，建議找官方駐場團隊</li>
+      <li><b>湯澤 NASPA 中文滑雪學校（KRT）</b>／<b>NASPA International Kids School</b>（3–6 歲專用）</li>
+      <li>報到：飯店 <b>1 樓行李寄存旁</b></li>
+      <li>上課：<b>10:00–12:00</b> 或 <b>13:30–15:30</b>（2 小時）</li>
+      <li>兩校同一窗口：官方 LINE <b>@455doelv</b></li>
+    </ul>
+    <div class="note">大人與 5 歲女兒皆為<b>雙板零基礎</b>。預約時用 LINE 詢問指定<b>中文女教練</b>，以及 5 歲兒童學校與大人課的搭配方式。</div>
+    <div class="links">
+      <a class="btn" href="https://lin.ee/yoT9pRK" target="_blank" rel="noopener">LINE 詢問課程</a>
+      <a class="btn alt" href="https://www.naspa.co.jp/ski/ski-school/" target="_blank" rel="noopener">看看實景・滑雪學校官網</a>
     </div>
   </details>
 
@@ -413,6 +468,7 @@ footer summary{cursor:pointer}
     <h2>東京日比谷美居 <span class="chip c-ok">已訂</span></h2>
     <ul>
       <li>2/12 下午從 NASPA 新大谷搭上越新幹線回東京後入住</li>
+      <li>✅ 入住時直接領取 2/11 寄放的大行李（2026/12/28 飯店回信確認）</li>
       <li>2/12–2/14，2 晚</li>
       <li>用第二張 <b>Stay Plus</b>（第 2 晚免費）</li>
       <li>高級房・2 張單人床</li>
