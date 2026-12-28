@@ -164,6 +164,22 @@ footer summary{cursor:pointer}
 .todo .tasks a{color:var(--pick)}
 .todo .tasks .done{color:var(--mute)}
 #ski .fold summary h2 .chip{white-space:nowrap}
+#ski .buggy{background:linear-gradient(135deg,#fff,#f3f5fc)}
+#ski .buggy-photos .wide{grid-column:1 / -1}
+#ski .buggy-photos .wide img{aspect-ratio:1200/920}
+#ski .buggy-photos img{aspect-ratio:4/3}
+#ski .baths a{cursor:zoom-in}
+#ski .slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 10px}
+#ski .slots span{text-align:center;padding:7px 0;border-radius:10px;background:linear-gradient(135deg,#12304E,#1F4A70);color:#fff;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.lightbox{width:100%;max-width:100%;height:100%;max-height:100%;margin:0;padding:16px;border:0;background:rgba(6,16,29,.95);color:#fff}
+.lightbox[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.lightbox::backdrop{background:rgba(6,16,29,.8)}
+.lightbox img{display:block;max-width:100%;max-height:76vh;max-height:76dvh;object-fit:contain;border-radius:12px}
+.lightbox .lb-caption{font-size:14px;text-align:center;color:#eef5fb}
+.lightbox .lb-controls{display:flex;gap:10px}
+.lightbox button{min-width:44px;height:44px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:15px;cursor:pointer}
+.lightbox .lb-close{position:absolute;top:12px;right:12px}
+body.lightbox-open{overflow:hidden}
 </style>
 </head>
 <body>
@@ -233,6 +249,7 @@ footer summary{cursor:pointer}
       <li><span class="chip c-tent">尚未預約</span><div>LINE <a href="https://lin.ee/yoT9pRK" target="_blank" rel="noopener"><b>@455doelv</b></a> 詢問 2/11 下午或 2/12 上午雙板中文女教練</div></li>
       <li><span class="chip c-tent">待辦</span><div><b>1/28</b> 搶 NASPA 私人湯屋＋訂中信機場接送</div></li>
       <li><span class="chip c-tent">待確認</span><div>等 NASPA 飯店回信確認訂房／免費纜車券</div></li>
+      <li><span class="chip c-plan">選配</span><div>決定 2/11 晚間是否預約夜間雪地履帶車（前一日 15:00 前，尚未預約）</div></li>
       <li class="done"><span class="chip c-ok">已確認</span><div>✅ 日比谷美居已回信確認：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取。去越後湯澤搭新幹線只要帶輕裝過夜包。<span class="src" style="display:block">2026/12/28 飯店回信確認</span></div></li>
     </ul>
   </details>
@@ -387,7 +404,6 @@ footer summary{cursor:pointer}
     <div class="price"><span>3.5 小時券／1 日券<small>圍起來的雪盆區<br>2 歲以上，大人小孩同價</small></span><span class="v">¥2,000／¥2,500</span></div>
     <div class="note">需另購門票，不能用纜車券；未就學兒童須由已購票的大人陪同。</div>
     <h3>免搭纜車的雪地體驗・3 歲以上</h3>
-    <div class="price"><span>夜間雪地履帶車上山頂<small>5 人座，約 30 分鐘，18:00–20:45<br>須於前一日 15:00 前預約</small></span><span class="v">¥13,000／組</span></div>
     <div class="price"><span>雪上橡皮艇<small>大人／3–11 歲</small></span><span class="v">¥1,500／¥1,000</span></div>
     <div class="price"><span>親子雪上摩托車<small>2 人</small></span><span class="v">¥2,000</span></div>
     <p class="src">2026/12/28 官網查證</p>
@@ -417,6 +433,39 @@ footer summary{cursor:pointer}
     <div class="links">
       <a class="btn" href="https://lin.ee/yoT9pRK" target="_blank" rel="noopener">LINE 詢問課程</a>
       <a class="btn alt" href="https://www.naspa.co.jp/ski/ski-school/" target="_blank" rel="noopener">看看實景・滑雪學校官網</a>
+    </div>
+  </details>
+
+  <details class="card fold buggy">
+    <summary><h2>夜間雪地履帶車 <span class="chip c-plan">選配</span></h2></summary>
+    <div class="baths buggy-photos">
+      <figure class="wide">
+        <a href="img/naspa-buggy-summit.jpg" target="_blank" rel="noopener" aria-label="放大查看山頂俯瞰越後湯澤夜景"><img src="img/naspa-buggy-summit.jpg" alt="夜間山頂的雪地履帶車與越後湯澤夜景" width="1200" height="920" loading="lazy"></a>
+        <figcaption><b>山頂俯瞰越後湯澤夜景</b></figcaption>
+      </figure>
+      <figure>
+        <a href="img/naspa-buggy-cabin.jpg" target="_blank" rel="noopener" aria-label="放大查看全罩式密閉車身"><img src="img/naspa-buggy-cabin.jpg" alt="NASPA 飯店前的全罩式密閉雪地履帶車" width="1200" height="900" loading="lazy"></a>
+        <figcaption><b>全罩式密閉車身</b></figcaption>
+      </figure>
+      <figure>
+        <a href="img/naspa-buggy-family.jpg" target="_blank" rel="noopener" aria-label="放大查看親子夜間合照"><img src="img/naspa-buggy-family.jpg" alt="親子在夜間山頂與雪地履帶車合照" width="1200" height="900" loading="lazy"></a>
+        <figcaption><b>親子夜間合照</b></figcaption>
+      </figure>
+    </div>
+    <div class="price"><span>整車包車<small>最多 5 人，3 歲以上<br>全程由專業教練駕駛</small></span><span class="v">¥13,000／組</span></div>
+    <ul style="margin-top:8px">
+      <li>2024–25 季起升級<b>全罩式密閉暖氣車</b>，有前擋風玻璃、玻璃車門與空調暖氣，不怕吹風，也不用搭開放式纜車</li>
+    </ul>
+    <h3>2/11 晚間場次・約 30 分鐘</h3>
+    <div class="slots"><span>18:00</span><span>18:45</span><span>19:30</span><span>20:15</span></div>
+    <ul>
+      <li>提早 <b>5 分鐘</b>到雪具租借店內櫃檯集合，可依晚餐時間選擇場次</li>
+      <li>最慢<b>前一日 15:00 前</b>線上預約，或當日 <b>10:00–15:00</b> 現場櫃檯報名</li>
+    </ul>
+    <p class="src">2026/12/28 官網查證</p>
+    <div class="links">
+      <a class="btn" href="https://www.naspa.co.jp/ski/snowplay/" target="_blank" rel="noopener">看看實景・NASPA 官網</a>
+      <a class="btn alt" href="https://niigata-kankou.or.jp/experience/45151" target="_blank" rel="noopener">新潟縣觀光ナビ介紹</a>
     </div>
   </details>
 
@@ -514,6 +563,57 @@ footer summary{cursor:pointer}
   }
   window.addEventListener('hashchange', route);
   route();
+})();
+</script>
+<dialog class="lightbox" id="lightbox" aria-label="放大照片">
+  <button type="button" class="lb-close" aria-label="關閉">✕</button>
+  <img alt="">
+  <div class="lb-caption" aria-live="polite"></div>
+  <div class="lb-controls">
+    <button type="button" class="lb-prev" aria-label="上一張">‹ 上一張</button>
+    <button type="button" class="lb-next" aria-label="下一張">下一張 ›</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var box=document.getElementById('lightbox');
+  if(!box || typeof box.showModal!=='function') return;
+  var img=box.querySelector('img'), caption=box.querySelector('.lb-caption');
+  var group=[], index=0, startX=null, startY=null;
+  function show(i){
+    index=(i+group.length)%group.length;
+    var a=group[index], thumb=a.querySelector('img');
+    img.src=a.getAttribute('href');
+    img.alt=thumb.alt;
+    caption.textContent=a.parentElement.querySelector('figcaption b').textContent+'（'+(index+1)+' / '+group.length+'）';
+  }
+  document.querySelectorAll('#ski .baths figure > a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(e.button!==0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      group=Array.prototype.slice.call(a.closest('.baths').querySelectorAll('figure > a'));
+      show(group.indexOf(a));
+      box.showModal();
+      document.body.classList.add('lightbox-open');
+    });
+  });
+  box.querySelector('.lb-close').addEventListener('click',function(){box.close();});
+  box.querySelector('.lb-prev').addEventListener('click',function(){show(index-1);});
+  box.querySelector('.lb-next').addEventListener('click',function(){show(index+1);});
+  box.addEventListener('click',function(e){if(e.target===box) box.close();});
+  box.addEventListener('close',function(){document.body.classList.remove('lightbox-open');img.removeAttribute('src');});
+  box.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();show(index-1);}
+    if(e.key==='ArrowRight'){e.preventDefault();show(index+1);}
+  });
+  img.addEventListener('touchstart',function(e){startX=e.changedTouches[0].clientX;startY=e.changedTouches[0].clientY;},{passive:true});
+  img.addEventListener('touchend',function(e){
+    if(startX===null) return;
+    var dx=e.changedTouches[0].clientX-startX, dy=e.changedTouches[0].clientY-startY;
+    if(Math.abs(dx)>50 && Math.abs(dx)>Math.abs(dy)) show(index+(dx<0?1:-1));
+    startX=null;
+  },{passive:true});
 })();
 </script>
 </body>
