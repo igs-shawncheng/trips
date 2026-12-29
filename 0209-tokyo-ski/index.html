@@ -232,6 +232,21 @@ body.lightbox-open{overflow:hidden}
 .tokyo-photo figcaption span{display:block;font-size:11.5px;color:var(--mute)}
 .tokyo-photo figcaption a{color:var(--mute)}
 .via{display:block;color:#4B5E70;font-size:13.5px}
+/* meal options */
+.meals{list-style:none;margin:8px 0;padding:0}
+.meals li{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.meals li:last-child{border-bottom:0}
+.meals .meal-pick{background:#fff4e8;border:1px solid #f0d5ba;border-radius:12px;padding:9px 10px;margin-bottom:3px}
+.meal-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:15px;font-weight:700}
+.meal-top a{color:var(--night2);text-decoration:underline;text-decoration-color:#b8c8d6;text-underline-offset:3px;min-width:0}
+.meal-tag{flex:none;font-size:11px;line-height:1.6;font-weight:600;color:#72513b;background:#f5eee7;border-radius:99px;padding:1px 7px}
+.meal-meta{font-size:12.5px;color:#536576;margin-top:2px}
+.meal-intro{font-size:14px;line-height:1.6;margin:8px 0}
+.meal-sub{font-size:14px;margin:12px 0 2px;color:var(--night2)}
+.meal-extra{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}
+.meal-extra>summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--pick)}
+#ski .meal-card{color:var(--ink);background:#fff;overflow-wrap:anywhere}
+#ski .meal-card .sum{color:#4B5E70}
 </style>
 </head>
 <body>
@@ -374,18 +389,35 @@ body.lightbox-open{overflow:hidden}
   </details>
 
   <details class="card fold air">
-    <summary><span class="fold-head"><h2>抵達當晚</h2><span class="sum">約 19:00 到飯店，附近吃晚餐後休息</span></span></summary>
+    <summary><span class="fold-head"><h2>抵達當晚</h2><span class="sum">約 19:00 到飯店，建議買超商晚餐後休息</span></span></summary>
     <div class="tl"><div class="t">約19:00</div><div>日比谷美居辦入住，放好行李</div>
-      <div class="t">晚餐</div><div>從飯店<b>步行</b>到附近餐廳吃飯，再<b>步行</b>回飯店<br>或步行約 10 分鐘到 <a href="https://www.hibiya.tokyo-midtown.com/jp/" target="_blank" rel="noopener">東京ミッドタウン日比谷</a> 吃晚餐，順看 6 樓免費燈飾</div>
+      <div class="t">晚餐</div><div>建議從飯店<b>步行約 1–2 分鐘</b>到 <b>7-Eleven 內幸町 1 丁目店</b>買晚餐，回房吃<br>或<b>步行</b>到附近餐廳，再<b>步行</b>回飯店；也可步行約 10 分鐘到 <a href="https://www.hibiya.tokyo-midtown.com/jp/" target="_blank" rel="noopener">東京ミッドタウン日比谷</a> 吃晚餐，順看 6 樓免費燈飾</div>
       <div class="t">晚上</div><div>回飯店休息</div></div>
     <p class="src">計程車時間：<a href="https://www.mercure-tokyo-hibiya.com/ja/" target="_blank" rel="noopener">日比谷美居官網</a>・2026/12/29 查證</p>
+  </details>
+
+  <details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/9 晚餐・吃什麼</h2><span class="sum">建議吃超商，也可選餐廳或外帶</span></span></summary>
+    <p class="meal-intro"><b>抵達當晚建議吃超商：</b>約 19:00 到飯店，散步買飯糰、便當回房吃，早點休息。</p><ul class="meals">
+<li class="meal-pick"><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E5%86%85%E5%B9%B8%E7%94%BA1%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%86%85%E5%B9%B8%E7%94%BA1-6-6" target="_blank" rel="noopener">7-Eleven 內幸町 1 丁目店 ↗</a><span class="meal-tag">建議・超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、三明治、關東煮帶回飯店吃</div><div class="meal-meta">日比谷美居步行約 1–2 分鐘｜24 小時，無需預約</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80640/" target="_blank" rel="noopener">HIBIYA FOOD HALL・VIETNAMESE CYCLO ↗</a><span class="meal-tag">美食街</span></div><div><b>¥1,100 起</b>｜越南河粉、生春捲，也可到同區其他攤位</div><div class="meal-meta">日比谷 Midtown B1；飯店步行約 10 分鐘｜最後點餐 22:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80200/" target="_blank" rel="noopener">鈴波 ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥1,925 起</b>｜酒粕醃銀鱈定食，口味偏甜</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜最後點餐 20:30；不接受預約，僅約 20 席</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21500/" target="_blank" rel="noopener">NADABAN ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥2,500 起</b>｜關西烏龍麵、爐端燒</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+<li><div class="meal-top"><a href="https://www.ecute.jp/edition_shimbashi/shop/3370" target="_blank" rel="noopener">サカナバッカ ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥1,000–2,000</b>｜海鮮丼、生魚片帶回飯店</div><div class="meal-meta">新橋站 B1，Ecute Edition 新橋汐留地下改札口一帶；飯店步行約 5–8 分鐘｜週一至週六至 21:00；在剪票口外，可直接購買</div></li>
+<li><div class="meal-top"><a href="https://www.mercure-tokyo-hibiya.com/ja/restaurant-cafe-bar/la-scene/" target="_blank" rel="noopener">飯店 La Scène ↗</a><span class="meal-tag">飯店餐廳</span></div><div><b>分享式 ¥4,000 起</b>｜法式單點料理或分享式餐點</div><div class="meal-meta">日比谷美居 B1，不用出門｜晚餐最後點餐 21:00；建議先確認有無座位</div></li>
+</ul><details class="meal-extra"><summary>其他選擇：銀座三越、披薩、麵包</summary><ul class="meals">
+<li><div class="meal-top"><a href="https://www.mitsukoshi.mistore.jp/ginza/access.html" target="_blank" rel="noopener">銀座三越地下食品 ↗</a><span class="meal-tag">百貨地下街</span></div><div><b>約 ¥1,000–2,500</b>｜熟食、便當、壽司和甜點，回飯店吃</div><div class="meal-meta">飯店步行約 13 分鐘｜20:00 結束；抵達當晚時間較緊</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80100/" target="_blank" rel="noopener">boulangerie Bonheur ↗</a><span class="meal-tag">麵包外帶</span></div><div><b>約 ¥300 起</b>｜咖哩麵包、可頌等簡單果腹</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜8:00–21:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21900/" target="_blank" rel="noopener">GOOD CHEESE GOOD PIZZA ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥3,500 起</b>｜現做起司披薩，適合全家分享</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+</ul></details>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
   </details>
 
   <div class="card">
     <h2>當晚住宿 <span class="chip c-ok">已訂</span></h2>
     <ul><li>東京日比谷美居，<a href="#d0209h">看住宿細節 ›</a></li></ul>
   </div>
-  <div class="pager"><span style="flex:1"></span><a class="next" href="#d0209h">下一段：日比谷美居 ›</a></div>
+<div class="pager"><span style="flex:1"></span><a class="next" href="#d0209h">下一段：日比谷美居 ›</a></div>
 </section>
 
 <!-- 2/9-2/11 Mercure -->
@@ -462,16 +494,34 @@ body.lightbox-open{overflow:hidden}
     <div class="links"><a class="btn" href="https://www.tokyodomecity.anitouch.com/" target="_blank" rel="noopener">看看實景・Anitouch 官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%83%8B%E3%82%BF%E3%83%83%E3%83%81%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3" target="_blank" rel="noopener">Google Maps</a></div>
   </details>
 
-  <details class="card fold air">
-    <summary><span class="fold-head"><h2>東京巨蛋城・午餐</h2><span class="sum">東京巨蛋旁的遊樂商圈，吃飯或逛逛</span></span></summary>
-<figure class="tokyo-photo"><a href="img/tokyo-dome-city.jpg" target="_blank" rel="noopener"><img src="img/tokyo-dome-city.jpg" alt="東京巨蛋城夜間摩天輪" width="1200" height="770" loading="lazy"></a><figcaption><b>東京巨蛋城摩天輪</b><span>照片：<a href="https://commons.wikimedia.org/wiki/File:Tokyo_Dome_City_Ferris_Wheel.jpg" target="_blank" rel="noopener">Lucas Garron，CC0</a></span></figcaption></figure>
-    <ul>
-      <li>就在 Anitouch 周圍，從 Anitouch <b>步行</b>過去</li>
-      <li>東京巨蛋旁有許多餐廳和咖啡店，可以選一家吃午餐</li>
-      <li>也有雲霄飛車等遊樂設施和摩天輪，想玩可以另外買票</li>
-    </ul>
-    <p class="src">2026/12/29 查證・日本時間</p>
-    <div class="links"><a class="btn" href="https://www.tokyo-dome.co.jp/" target="_blank" rel="noopener">看看實景・東京巨蛋城官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3" target="_blank" rel="noopener">Google Maps</a></div>
+  <details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/10 午餐・吃什麼</h2><span class="sum">離開 Anitouch 後，在東京巨蛋城吃飯或買外帶</span></span></summary>
+    <figure class="tokyo-photo"><a href="img/tokyo-dome-city.jpg" target="_blank" rel="noopener"><img src="img/tokyo-dome-city.jpg" alt="東京巨蛋城夜間摩天輪" width="1200" height="770" loading="lazy"></a><figcaption><b>東京巨蛋城摩天輪</b><span>照片：<a href="https://commons.wikimedia.org/wiki/File:Tokyo_Dome_City_Ferris_Wheel.jpg" target="_blank" rel="noopener">Lucas Garron，CC0</a></span></figcaption></figure><p class="meal-intro">Anitouch 離開後原則上不能再入園；吃完步行回水道橋站。</p><ul class="meals">
+<li><div class="meal-top"><a href="https://www.tokyo-dome.co.jp/gourmet-shops/gourmet/kamukura" target="_blank" rel="noopener">どうとんぼり神座 ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥1,000 左右</b>｜清爽白菜拉麵</div><div class="meal-meta">Anitouch 樓上，黃色大樓 2 樓｜11:00 起；不接受預約，有兒童餐</div></li>
+<li><div class="meal-top"><a href="https://www.tokyo-dome.co.jp/gourmet-shops/gourmet/mangotreecafe" target="_blank" rel="noopener">Mango Tree Cafe ↗</a><span class="meal-tag">餐廳</span></div><div><b>午餐約 ¥1,650；兒童餐約 ¥750</b>｜泰式炒河粉、咖哩</div><div class="meal-meta">LaQua 2 樓；Anitouch 步行約 5 分鐘｜11:00 起營業；可外帶</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%A0%E3%83%BC%E3%83%9F%E3%83%B3%E3%83%99%E3%83%BC%E3%82%AB%E3%83%AA%E3%83%BC%26%E3%82%AB%E3%83%95%E3%82%A7%20%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3%20%E3%83%A9%E3%82%AF%E3%83%BC%E3%82%A2%E5%BA%97" target="_blank" rel="noopener">Moomin Bakery & Cafe ↗</a><span class="meal-tag">餐廳</span></div><div><b>拼盤 ¥1,800；兒童餐 ¥750</b>｜麵包、午餐拼盤和兒童餐</div><div class="meal-meta">LaQua 1 樓；Anitouch 步行約 5 分鐘｜午餐餐點約 11:00 起；人多時需候位</div></li>
+<li><div class="meal-top"><a href="https://www.tokyo-dome.co.jp/gourmet-shops/gourmet/gofun-hanbijae" target="_blank" rel="noopener">GO-FUN 美食街 ↗</a><span class="meal-tag">美食街</span></div><div><b>約 ¥1,000</b>｜韓式拌飯、紫菜飯捲等多種選擇</div><div class="meal-meta">東京巨蛋城遊樂區內；Anitouch 步行約 5–8 分鐘｜平日 11:00 起；各人可買不同餐點共桌</div></li>
+<li><div class="meal-top"><a href="https://www.tokyo-dome.co.jp/gourmet-shops/gourmet/cappy" target="_blank" rel="noopener">CAPPY cafe ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥1,000 以內</b>｜水豚造型漢堡等輕食</div><div class="meal-meta">Hi!EVERYVALLEY 1 樓，黃色大樓旁｜平日 11:30 開始營業</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E6%96%87%E4%BA%AC%E5%BE%8C%E6%A5%BD1%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%BE%8C%E6%A5%BD1-1-1" target="_blank" rel="noopener">7-Eleven 文京後樂 1 丁目店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜飯糰、三明治、便當</div><div class="meal-meta">Anitouch 往水道橋站方向，步行約 3 分鐘｜24 小時</div></li>
+</ul><div class="links"><a class="btn alt" href="https://www.tokyo-dome.co.jp/" target="_blank" rel="noopener">看看實景・東京巨蛋城官網</a></div>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
+  </details>
+
+<details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/10 晚餐・吃什麼</h2><span class="sum">回飯店附近決定，餐廳、外帶或超商都可以</span></span></summary>
+    <p class="meal-intro">可在飯店附近買外帶，或走到日比谷 Midtown 吃飯。</p><ul class="meals">
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80640/" target="_blank" rel="noopener">HIBIYA FOOD HALL・VIETNAMESE CYCLO ↗</a><span class="meal-tag">美食街</span></div><div><b>¥1,100 起</b>｜越南河粉、生春捲，也可到同區其他攤位</div><div class="meal-meta">日比谷 Midtown B1；飯店步行約 10 分鐘｜最後點餐 22:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80200/" target="_blank" rel="noopener">鈴波 ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥1,925 起</b>｜酒粕醃銀鱈定食，口味偏甜</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜最後點餐 20:30；不接受預約，僅約 20 席</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21500/" target="_blank" rel="noopener">NADABAN ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥2,500 起</b>｜關西烏龍麵、爐端燒</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+<li><div class="meal-top"><a href="https://www.ecute.jp/edition_shimbashi/shop/3370" target="_blank" rel="noopener">サカナバッカ ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥1,000–2,000</b>｜海鮮丼、生魚片帶回飯店</div><div class="meal-meta">新橋站 B1，Ecute Edition 新橋汐留地下改札口一帶；飯店步行約 5–8 分鐘｜週一至週六至 21:00；在剪票口外，可直接購買</div></li>
+<li><div class="meal-top"><a href="https://www.mercure-tokyo-hibiya.com/ja/restaurant-cafe-bar/la-scene/" target="_blank" rel="noopener">飯店 La Scène ↗</a><span class="meal-tag">飯店餐廳</span></div><div><b>分享式 ¥4,000 起</b>｜法式單點料理或分享式餐點</div><div class="meal-meta">日比谷美居 B1，不用出門｜晚餐最後點餐 21:00；建議先確認有無座位</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E5%86%85%E5%B9%B8%E7%94%BA1%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%86%85%E5%B9%B8%E7%94%BA1-6-6" target="_blank" rel="noopener">7-Eleven 內幸町 1 丁目店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、三明治、關東煮帶回飯店吃</div><div class="meal-meta">日比谷美居步行約 1–2 分鐘｜24 小時，無需預約</div></li>
+</ul><details class="meal-extra"><summary>其他選擇：銀座三越、披薩、麵包</summary><ul class="meals">
+<li><div class="meal-top"><a href="https://www.mitsukoshi.mistore.jp/ginza/access.html" target="_blank" rel="noopener">銀座三越地下食品 ↗</a><span class="meal-tag">百貨地下街</span></div><div><b>約 ¥1,000–2,500</b>｜熟食、便當、壽司和甜點，回飯店吃</div><div class="meal-meta">飯店步行約 13 分鐘｜20:00 結束</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80100/" target="_blank" rel="noopener">boulangerie Bonheur ↗</a><span class="meal-tag">麵包外帶</span></div><div><b>約 ¥300 起</b>｜咖哩麵包、可頌等簡單果腹</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜8:00–21:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21900/" target="_blank" rel="noopener">GOOD CHEESE GOOD PIZZA ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥3,500 起</b>｜現做起司披薩，適合全家分享</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+</ul></details>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
   </details>
 
   <div class="pager"><a href="#d0209h">‹ 日比谷美居</a><a class="next" href="#ski">玩雪主軸 ›</a></div>
@@ -523,6 +573,19 @@ body.lightbox-open{overflow:hidden}
     </details>
   </div>
 
+<details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/11 午餐・吃什麼</h2><span class="sum">車上吃鐵路便當，或到 NASPA 吃熱食</span></span></summary>
+    <p class="meal-intro">約 13:00 到 Pingu Kids Garden；想照原時間玩，可先在新幹線上吃，或提早到 NASPA。</p><ul class="meals">
+<li><div class="meal-top"><a href="https://www.gransta.jp/mall/gransta_tokyo/ekibenyaodori/" target="_blank" rel="noopener">東京站 駅弁屋 踊 ↗</a><span class="meal-tag">鐵路便當</span></div><div><b>約 ¥1,000–2,000</b>｜在新幹線上吃各地鐵路便當，到了就能直接玩雪</div><div class="meal-meta">東京站 1 樓中央通道；飯店步行到新橋站 3 分鐘，搭 JR 約 4 分鐘｜6:00–21:00；在 JR 一般路線剪票口內、新幹線轉乘口前</div></li>
+<li><div class="meal-top"><a href="https://www.naspa.co.jp/ski/facilities/restaurant.html" target="_blank" rel="noopener">Cafeteria Aurora ↗</a><span class="meal-tag">自助取餐</span></div><div><b>擔擔麵 ¥1,600</b>｜味噌擔擔麵等熱食</div><div class="meal-meta">NASPA 主館 4 樓｜11:00 起，最後點餐 15:30</div></li>
+<li><div class="meal-top"><a href="https://www.naspa.co.jp/ski/facilities/restaurant.html" target="_blank" rel="noopener">Fontana ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥2,400–5,000；兒童餐 ¥2,500</b>｜洋食、三明治、義大利麵</div><div class="meal-meta">NASPA 主館 4 樓｜2/11 有營業；11:30 起，最後點餐 13:30，午餐免預約</div></li>
+<li><div class="meal-top"><a href="https://www.naspa.co.jp/ski/facilities/restaurant.html" target="_blank" rel="noopener">Snow Rancho ↗</a><span class="meal-tag">雪場餐點</span></div><div><b>肉醬義大利麵 ¥1,550</b>｜肉醬義大利麵、可麗餅</div><div class="meal-meta">NASPA 雪場 Garden Log Center｜熱食最後點餐 14:30；只收現金、電子錢包</div></li>
+<li><div class="meal-top"><a href="https://www.e-yuzawa.gr.jp/gourmet/bakudan-onigiri-echigoyuzawaekit/" target="_blank" rel="noopener">爆弾おにぎり家 ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥500–1,000</b>｜現做的超大魚沼越光米飯糰，可分食</div><div class="meal-meta">越後湯澤站內 CoCoLo，ぽんしゅ館｜9:30–19:00，最後點餐 18:30；不接受預約，份量大</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E8%A5%BF%E5%8F%A3%E5%BA%97%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E9%83%A1%E6%B9%AF%E6%B2%A2%E7%94%BA%E6%B9%AF%E6%B2%A22450" target="_blank" rel="noopener">7-Eleven 越後湯澤西口店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、熱食和飲料</div><div class="meal-meta">越後湯澤站西口步行約 1–2 分鐘｜24 小時；從車站搭免費接駁車前先買</div></li>
+</ul>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
+  </details>
+
   <div class="card">
     <h2>2/12（五）石打丸山 → 東京</h2>
     <div class="tl">
@@ -532,7 +595,7 @@ body.lightbox-open{overflow:hidden}
       <div class="t">上山</div><div>買好票後<br>約 <b>11:00</b> 三人一起搭 Sunrise Express <b>密閉纜車</b>，約 7 分鐘</div>
       <div class="t">玩雪</div><div><b>三人一起</b>玩雪橇、玩雪<br>再到露台看雪景</div>
       <div class="t">12:10</div><div>最晚此時到<b>咖啡廳 1 樓</b>報到、點外帶午餐</div>
-      <div class="t">12:40</div><div><b>圓頂帳篷</b>吃午餐，至 13:40<br>尚未預約</div>
+      <div class="t">12:40</div><div><b>圓頂帳篷</b>吃午餐，至 13:40<br>餐點從雪場咖啡廳外帶；尚未預約</div>
       <div class="t">下山</div><div>13:40 後再玩雪一下<br>約 14:05 三人一起搭纜車下山</div>
       <div class="t">14:45</div><div>中央口搭免費接駁車<br><b>15:02</b> 到越後湯澤站東口，取回過夜包</div>
       <div class="t">回程</div><div>可順逛 <b>CoCoLo</b> 買伴手禮<br>從越後湯澤站搭<b>上越新幹線</b>到東京站</div>
@@ -677,18 +740,40 @@ body.lightbox-open{overflow:hidden}
     </div>
   </details>
 
-  <details class="card fold">
-    <summary><h2>晚餐</h2></summary>
-    <ul>
-      <li>搭接駁到越後湯澤站前，逛站內 <b>CoCoLo 湯澤</b>、清酒博物館周邊</li>
-      <li>或留在館內吃 <b>O's Dining</b> 自助晚餐</li>
-    </ul>
-    <div class="price"><span>O's Dining 冬季晚餐<small>大人／4–12 歲</small></span><span class="v">¥11,000／¥7,700</span></div>
-    <p class="src">2026/12/28 官網查證</p>
-    <div class="links">
-      <a class="btn alt" href="https://www.naspa.co.jp/restaurant/buffet_dining/" target="_blank" rel="noopener">看看實景・O's Dining</a>
-      <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=CoCoLo+Echigo-Yuzawa" target="_blank" rel="noopener">CoCoLo 湯澤地圖</a>
-    </div>
+  <details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/11 晚餐・吃什麼</h2><span class="sum">建議留在 NASPA，外帶抵達時先買</span></span></summary>
+    <div class="note"><b>2/11（四）接駁車提早結束：</b>免費接駁最後一班從 NASPA <b>19:00</b> 出發、越後湯澤站西口 <b>19:10</b> 回程。依官方時刻表，延後班次 2/11 不適用，因此 18:30 後外出吃晚餐，回程需搭計程車。<a href="https://www.naspa.co.jp/access/" target="_blank" rel="noopener"> 查看接駁時刻</a></div><p class="meal-intro">NASPA 館內只有販售點心與伴手禮的商店，沒有超商，也沒有客房送餐。</p><ul class="meals">
+<li><div class="meal-top"><a href="https://www.naspa.co.jp/restaurant/buffet_dining/" target="_blank" rel="noopener">O's Dining ↗</a><span class="meal-tag">飯店自助餐</span></div><div><b>大人 ¥11,000；4–12 歲 ¥7,700</b>｜日西式自助餐、烤牛肉和甜點</div><div class="meal-meta">NASPA 館內｜17:30–21:00，最後點餐 20:30；免預約，客滿可能需等候</div></li>
+<li><div class="meal-top"><a href="https://www.gransta.jp/mall/gransta_tokyo/ekibenyaodori/" target="_blank" rel="noopener">東京站 駅弁屋 踊 ↗</a><span class="meal-tag">鐵路便當</span></div><div><b>約 ¥1,000–2,000</b>｜早上出發時另外多買一份，晚上在房間吃</div><div class="meal-meta">東京站 1 樓中央通道；飯店步行到新橋站 3 分鐘，搭 JR 約 4 分鐘｜6:00–21:00；在 JR 一般路線剪票口內、新幹線轉乘口前</div></li>
+<li><div class="meal-top"><a href="https://www.e-yuzawa.gr.jp/gourmet/bakudan-onigiri-echigoyuzawaekit/" target="_blank" rel="noopener">爆弾おにぎり家 ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥500–1,000</b>｜現做的超大魚沼越光米飯糰，可分食</div><div class="meal-meta">越後湯澤站內 CoCoLo，ぽんしゅ館｜9:30–19:00，最後點餐 18:30；不接受預約，份量大</div></li>
+<li><div class="meal-top"><a href="https://www.e-yuzawa.gr.jp/gourmet/yuzawakamakura/" target="_blank" rel="noopener">湯沢釜蔵 ↗</a><span class="meal-tag">餐廳</span></div><div><b>約 ¥3,000–4,000</b>｜海鮮、火鍋等居酒屋料理</div><div class="meal-meta">越後湯澤站西口步行約 3 分鐘；18:30 後需從 NASPA 搭計程車｜17:00 起，最後點餐 21:30；不定期休息；晚上回程建議搭計程車</div></li>
+<li><div class="meal-top"><a href="https://www.naspanewotani.com/facilities-shop-naspa/" target="_blank" rel="noopener">Shop NASPA ↗</a><span class="meal-tag">飯店商店</span></div><div><b>約數百日圓起</b>｜零嘴、笹雪等當地點心，搭配外帶正餐</div><div class="meal-meta">NASPA 主館 3 樓大廳｜通常 8:00–21:00；以伴手禮為主，不是超商</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E8%A5%BF%E5%8F%A3%E5%BA%97%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E9%83%A1%E6%B9%AF%E6%B2%A2%E7%94%BA%E6%B9%AF%E6%B2%A22450" target="_blank" rel="noopener">7-Eleven 越後湯澤西口店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、熱食和飲料</div><div class="meal-meta">越後湯澤站西口步行約 1–2 分鐘｜24 小時；<b>請在 2/11 抵達越後湯澤站時先買</b>，再搭接駁車上山</div></li>
+</ul>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
+  </details>
+
+<details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/12 傍晚・晚餐・吃什麼</h2><span class="sum">15:02 回越後湯澤站吃小吃，或回東京再吃晚餐</span></span></summary>
+    <h3 class="meal-sub">越後湯澤站：吃點心或提早吃晚餐</h3><ul class="meals">
+<li><div class="meal-top"><a href="https://hegisoba.co.jp/shop/echigo-yuzawa/" target="_blank" rel="noopener">小嶋屋 ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥1,120 起；小份天丼 ¥570</b>｜新潟特色へぎそば，也有小份天丼</div><div class="meal-meta">越後湯澤站內，步行即可｜11:00–19:30，最後點餐 19:00；全年無休</div></li>
+<li><div class="meal-top"><a href="https://www.e-yuzawa.gr.jp/gourmet/bakudan-onigiri-echigoyuzawaekit/" target="_blank" rel="noopener">爆弾おにぎり家 ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥500–1,000</b>｜現做的超大魚沼越光米飯糰，可分食</div><div class="meal-meta">越後湯澤站內 CoCoLo，ぽんしゅ館｜9:30–19:00，最後點餐 18:30；不接受預約，份量大</div></li>
+<li><div class="meal-top"><a href="https://jenic.jp/cocolo/shop/detail.php?sc_name=yuzawa&amp;id=770" target="_blank" rel="noopener">天地豊作 ↗</a><span class="meal-tag">餐廳</span></div><div><b>豬排飯約 ¥1,200</b>｜新潟醬汁豬排飯（たれかつ丼）、烏龍麵</div><div class="meal-meta">越後湯澤站內 CoCoLo 2 樓｜2/12 一般日 15:00 停止午間點餐，<b>16:30</b> 才重新營業；不接受預約</div></li>
+<li><div class="meal-top"><a href="https://www.e-yuzawa.gr.jp/gourmet/sobadokoro-nakanoya/" target="_blank" rel="noopener">中野屋 ↗</a><span class="meal-tag">餐廳</span></div><div><b>蕎麥麵約 ¥1,100 起</b>｜蕎麥麵、舞菇天婦羅</div><div class="meal-meta">越後湯澤站東口步行約 3 分鐘｜週四休，2/12 週五可去；觀光官網列至 20:00，售完可能提早結束</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E8%B6%8A%E5%BE%8C%E6%B9%AF%E6%B2%A2%E8%A5%BF%E5%8F%A3%E5%BA%97%20%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E9%83%A1%E6%B9%AF%E6%B2%A2%E7%94%BA%E6%B9%AF%E6%B2%A22450" target="_blank" rel="noopener">7-Eleven 越後湯澤西口店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、熱食和飲料</div><div class="meal-meta">越後湯澤站西口步行約 1–2 分鐘｜24 小時；可趁轉車時購買</div></li>
+</ul><details class="meal-extra"><summary>回到東京再吃晚餐（日比谷附近）</summary><ul class="meals">
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80640/" target="_blank" rel="noopener">HIBIYA FOOD HALL・VIETNAMESE CYCLO ↗</a><span class="meal-tag">美食街</span></div><div><b>¥1,100 起</b>｜越南河粉、生春捲，也可到同區其他攤位</div><div class="meal-meta">日比谷 Midtown B1；飯店步行約 10 分鐘｜最後點餐 22:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80200/" target="_blank" rel="noopener">鈴波 ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥1,925 起</b>｜酒粕醃銀鱈定食，口味偏甜</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜最後點餐 20:30；不接受預約，僅約 20 席</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21500/" target="_blank" rel="noopener">NADABAN ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥2,500 起</b>｜關西烏龍麵、爐端燒</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+<li><div class="meal-top"><a href="https://www.ecute.jp/edition_shimbashi/shop/3370" target="_blank" rel="noopener">サカナバッカ ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥1,000–2,000</b>｜海鮮丼、生魚片帶回飯店</div><div class="meal-meta">新橋站 B1，Ecute Edition 新橋汐留地下改札口一帶；飯店步行約 5–8 分鐘｜週一至週六至 21:00；在剪票口外，可直接購買</div></li>
+<li><div class="meal-top"><a href="https://www.mercure-tokyo-hibiya.com/ja/restaurant-cafe-bar/la-scene/" target="_blank" rel="noopener">飯店 La Scène ↗</a><span class="meal-tag">飯店餐廳</span></div><div><b>分享式 ¥4,000 起</b>｜法式單點料理或分享式餐點</div><div class="meal-meta">日比谷美居 B1，不用出門｜晚餐最後點餐 21:00；建議先確認有無座位</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E5%86%85%E5%B9%B8%E7%94%BA1%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%86%85%E5%B9%B8%E7%94%BA1-6-6" target="_blank" rel="noopener">7-Eleven 內幸町 1 丁目店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、三明治、關東煮帶回飯店吃</div><div class="meal-meta">日比谷美居步行約 1–2 分鐘｜24 小時，無需預約</div></li>
+</ul><details class="meal-extra"><summary>其他選擇：銀座三越、披薩、麵包</summary><ul class="meals">
+<li><div class="meal-top"><a href="https://www.mitsukoshi.mistore.jp/ginza/access.html" target="_blank" rel="noopener">銀座三越地下食品 ↗</a><span class="meal-tag">百貨地下街</span></div><div><b>約 ¥1,000–2,500</b>｜熟食、便當、壽司和甜點，回飯店吃</div><div class="meal-meta">飯店步行約 13 分鐘｜20:00 結束</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80100/" target="_blank" rel="noopener">boulangerie Bonheur ↗</a><span class="meal-tag">麵包外帶</span></div><div><b>約 ¥300 起</b>｜咖哩麵包、可頌等簡單果腹</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜8:00–21:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21900/" target="_blank" rel="noopener">GOOD CHEESE GOOD PIZZA ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥3,500 起</b>｜現做起司披薩，適合全家分享</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+</ul></details></details>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
   </details>
 
   <details class="card fold warmcard onsen">
@@ -755,7 +840,7 @@ body.lightbox-open{overflow:hidden}
   </details>
 
   <details class="card fold air">
-    <summary><span class="fold-head"><h2>銀座木村家・午餐</h2><span class="sum">2 樓吃三明治和甜點，1 樓買豆沙包</span></span></summary>
+    <summary><span class="fold-head"><h2>2/13 午餐・銀座木村家</h2><span class="sum">2 樓吃三明治和甜點，1 樓買豆沙包</span></span></summary>
 <figure class="tokyo-photo"><a href="img/kimuraya-cafe.jpg" target="_blank" rel="noopener"><img src="img/kimuraya-cafe.jpg" alt="喫茶木村家窗邊的豆沙包與銀座街景" width="1200" height="903" loading="lazy"></a><figcaption><b>喫茶木村家窗邊座位</b><span>照片：銀座木村家官網</span></figcaption></figure>
     <ul>
       <li>地址：銀座 4-5-7</li>
@@ -825,6 +910,23 @@ body.lightbox-open{overflow:hidden}
     <div class="links"><a class="btn" href="https://www.hibiya.tokyo-midtown.com/jp/" target="_blank" rel="noopener">看看實景・日比谷 Midtown 官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%9F%E3%83%83%E3%83%89%E3%82%BF%E3%82%A6%E3%83%B3%E6%97%A5%E6%AF%94%E8%B0%B7" target="_blank" rel="noopener">Google Maps</a></div>
   </details>
 
+<details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/13 晚餐・吃什麼</h2><span class="sum">日比谷 Midtown 晚餐，或買外帶回飯店</span></span></summary>
+    <p class="meal-intro">今晚預定走到東京ミッドタウン日比谷吃晚餐、賞燈，吃完步行約 10 分鐘回飯店。</p><ul class="meals">
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80640/" target="_blank" rel="noopener">HIBIYA FOOD HALL・VIETNAMESE CYCLO ↗</a><span class="meal-tag">美食街</span></div><div><b>¥1,100 起</b>｜越南河粉、生春捲，也可到同區其他攤位</div><div class="meal-meta">日比谷 Midtown B1；飯店步行約 10 分鐘｜最後點餐 22:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80200/" target="_blank" rel="noopener">鈴波 ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥1,925 起</b>｜酒粕醃銀鱈定食，口味偏甜</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜最後點餐 20:30；不接受預約，僅約 20 席</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21500/" target="_blank" rel="noopener">NADABAN ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥2,500 起</b>｜關西烏龍麵、爐端燒</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+<li><div class="meal-top"><a href="https://www.ecute.jp/edition_shimbashi/shop/3370" target="_blank" rel="noopener">サカナバッカ ↗</a><span class="meal-tag">外帶</span></div><div><b>約 ¥1,000–2,000</b>｜海鮮丼、生魚片帶回飯店</div><div class="meal-meta">新橋站 B1，Ecute Edition 新橋汐留地下改札口一帶；飯店步行約 5–8 分鐘｜週一至週六至 21:00；在剪票口外，可直接購買</div></li>
+<li><div class="meal-top"><a href="https://www.mercure-tokyo-hibiya.com/ja/restaurant-cafe-bar/la-scene/" target="_blank" rel="noopener">飯店 La Scène ↗</a><span class="meal-tag">飯店餐廳</span></div><div><b>分享式 ¥4,000 起</b>｜法式單點料理或分享式餐點</div><div class="meal-meta">日比谷美居 B1，不用出門｜晚餐最後點餐 21:00；建議先確認有無座位</div></li>
+<li><div class="meal-top"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%BB%E3%83%96%E3%83%B3-%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%20%E5%86%85%E5%B9%B8%E7%94%BA1%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%86%85%E5%B9%B8%E7%94%BA1-6-6" target="_blank" rel="noopener">7-Eleven 內幸町 1 丁目店 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜便當、飯糰、三明治、關東煮帶回飯店吃</div><div class="meal-meta">日比谷美居步行約 1–2 分鐘｜24 小時，無需預約</div></li>
+</ul><details class="meal-extra"><summary>其他選擇：銀座三越、披薩、麵包</summary><ul class="meals">
+<li><div class="meal-top"><a href="https://www.mitsukoshi.mistore.jp/ginza/access.html" target="_blank" rel="noopener">銀座三越地下食品 ↗</a><span class="meal-tag">百貨地下街</span></div><div><b>約 ¥1,000–2,500</b>｜熟食、便當、壽司和甜點，回飯店吃</div><div class="meal-meta">飯店步行約 13 分鐘｜20:00 結束</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/80100/" target="_blank" rel="noopener">boulangerie Bonheur ↗</a><span class="meal-tag">麵包外帶</span></div><div><b>約 ¥300 起</b>｜咖哩麵包、可頌等簡單果腹</div><div class="meal-meta">日比谷 Midtown B1；步行約 10 分鐘｜8:00–21:00</div></li>
+<li><div class="meal-top"><a href="https://www.hibiya.tokyo-midtown.com/jp/restaurants/21900/" target="_blank" rel="noopener">GOOD CHEESE GOOD PIZZA ↗</a><span class="meal-tag">餐廳</span></div><div><b>¥3,500 起</b>｜現做起司披薩，適合全家分享</div><div class="meal-meta">日比谷 Midtown 2 樓；步行約 10 分鐘｜最後點餐 21:30；有兒童椅</div></li>
+</ul></details>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
+  </details>
+
   <div class="pager"><a href="#d0212h">‹ 日比谷美居</a><a class="next" href="#d0214">2/14 回台灣 ›</a></div>
 </section>
 
@@ -855,6 +957,18 @@ body.lightbox-open{overflow:hidden}
     <h2>回程機票 <span class="chip c-ok">已訂</span></h2>
     <ul><li>華航</li><li>成田第 2 航廈 <b>14:35</b> → 桃園 <b>17:45</b></li></ul>
   </div>
+<details class="card fold air meal-card">
+    <summary><span class="fold-head"><h2>2/14 午餐・吃什麼</h2><span class="sum">成田第 2 航廈：報到後在登機前吃飯</span></span></summary>
+    <p class="meal-intro">吉野家和全家在安檢前，可在報到前後順路用餐；其餘依下列位置選擇，並預留出境時間。</p><ul class="meals">
+<li><div class="meal-top"><a href="https://www.narita-airport.jp/en/shop/shop-search/?terminals=T2&amp;keyword=Yoshinoya" target="_blank" rel="noopener">Yoshinoya 吉野家 ↗</a><span class="meal-tag">速食／外帶</span></div><div><b>約 ¥600–1,000</b>｜牛肉丼</div><div class="meal-meta">T2 本館 2 樓，安檢前；從 B1 車站搭電梯上樓｜24 小時；吃完到 3 樓報到</div></li>
+<li><div class="meal-top"><a href="https://www.narita-airport.jp/ja/shop/shop-search/?terminals=T2&amp;keyword=SOJIBOU" target="_blank" rel="noopener">信州そば処 そじ坊 ↗</a><span class="meal-tag">餐廳</span></div><div><b>約 ¥1,000–2,000</b>｜蕎麥麵、天婦羅蕎麥</div><div class="meal-meta">T2 本館 4 樓，安檢前；報到後上樓｜7:00 起營業；不接受預約</div></li>
+<li><div class="meal-top"><a href="https://www.narita-airport.jp/ja/shop/shop-search/t2mn04_t0005b/" target="_blank" rel="noopener">McDonald's 麥當勞 ↗</a><span class="meal-tag">速食／外帶</span></div><div><b>套餐約 ¥700–1,200</b>｜漢堡、薯條套餐</div><div class="meal-meta">T2 本館 4 樓，安檢前｜有兒童餐；可外帶</div></li>
+<li><div class="meal-top"><a href="https://www.narita-airport.jp/ja/shop/shop-search/t2mn02_ginzakagari_j8/" target="_blank" rel="noopener">銀座篝 ↗</a><span class="meal-tag">餐廳</span></div><div><b>約 ¥1,700–2,200</b>｜雞白湯拉麵</div><div class="meal-meta">T2 本館 2 樓，通過安檢及出境審查後｜7:30 起；適合先出國境再吃飯</div></li>
+<li><div class="meal-top"><a href="https://www.narita-airport.jp/en/shop/shop-search/?terminals=T2&amp;keyword=FamilyMart" target="_blank" rel="noopener">FamilyMart 全家 ↗</a><span class="meal-tag">超商</span></div><div><b>約 ¥500–1,000</b>｜飯糰、三明治、便當和飲料</div><div class="meal-meta">T2 本館 B1，N'EX 出站後附近｜7:00–22:30；4 樓安檢前另有 7-Eleven</div></li>
+</ul>
+    <p class="src">2026/12/29 查證・日本時間。約估價格僅供參考；住宿均含飯店早餐。</p>
+  </details>
+
   <div class="pager"><a href="#d0213">‹ 2/13 銀座</a><a class="next" href="#">回行程總覽</a></div>
 </section>
 
