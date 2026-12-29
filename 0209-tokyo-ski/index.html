@@ -180,6 +180,12 @@ footer summary{cursor:pointer}
 .lightbox button{min-width:44px;height:44px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:15px;cursor:pointer}
 .lightbox .lb-close{position:absolute;top:12px;right:12px}
 body.lightbox-open{overflow:hidden}
+.kogen{background:linear-gradient(135deg,#fff,#f2f8fd)}
+#ski .kogen-photos{margin-top:10px;margin-bottom:10px}
+#ski .kogen-photos .wide{grid-column:1 / -1}
+#ski .kogen-photos figure+figure img{aspect-ratio:16/9}
+#ski .kogen-photos figcaption{padding:6px 10px}
+#ski .kogen-photos img{aspect-ratio:auto}
 </style>
 </head>
 <body>
@@ -250,15 +256,17 @@ body.lightbox-open{overflow:hidden}
       <li><span class="chip c-tent">待辦</span><div><b>1/28</b> 搶 NASPA 私人湯屋＋訂中信機場接送</div></li>
       <li><span class="chip c-tent">待確認</span><div>等 NASPA 飯店回信確認訂房／免費纜車券</div></li>
       <li><span class="chip c-plan">選配</span><div>決定 2/11 晚間是否預約夜間雪地履帶車（前一日 15:00 前，尚未預約）</div></li>
+      <li><span class="chip c-plan">選配</span><div>視天氣決定是否官網預購湯澤高原纜車來回票（尚未購票）</div></li>
       <li class="done"><span class="chip c-ok">已確認</span><div>✅ 日比谷美居已回信確認：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取。去越後湯澤搭新幹線只要帶輕裝過夜包。<span class="src" style="display:block">2026/12/28 飯店回信確認</span></div></li>
     </ul>
   </details>
 
   <footer>
     <div class="st">給朋友參考的行程，5 晚住宿皆已訂妥；其他費用以現場為準。</div>
-    NASPA 資訊：2026/12/28 官網查證
+    NASPA、湯澤高原資訊：2026/12/28 官網查證
     <details><summary>照片來源</summary>
       NASPA 新大谷及私人湯屋：NASPA 新大谷官網<br>
+      湯澤高原纜車：<a href="https://www.yuzawakogen.com/winter/ropeway/" target="_blank" rel="noopener">湯澤高原官網</a><br>
       成田機場：Marek Ślusarczyk，CC BY 3.0<br>
       日比谷公園（冬）：Kakidai，CC BY-SA 3.0<br>
       東京晴空塔（冬）：VaneTrz20，CC0<br>
@@ -367,7 +375,7 @@ body.lightbox-open{overflow:hidden}
         <li>✅ <b>日比谷美居已回信確認</b>：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取（2026/12/28 飯店回信確認）</li>
         <li>新幹線不需 JR Pass，單買來回約 <b>¥12,740–¥14,600</b>；5 歲不佔位免費</li>
         <li>車站到飯店一路上坡，建議搭接駁車；4 大雪場共通巴士本季起收費</li>
-        <li><b>湯澤高原纜車</b>：搭免費接駁回越後湯澤站，再步行約 7 分鐘，密閉式大車廂可看雪景</li>
+        <li><b>湯澤高原纜車</b>：搭免費接駁回越後湯澤站，再步行約 10 分鐘，密閉式大車廂可看雪景</li>
       </ul>
       <p class="src">2026/12/28 官網查證</p>
       <div class="links">
@@ -381,11 +389,61 @@ body.lightbox-open{overflow:hidden}
     <h2>2/12（五）NASPA 新大谷 → 東京</h2>
     <div class="tl">
       <div class="t">早餐</div><div>大人已含，5 歲現場補 <b>¥2,700</b></div>
-      <div class="t">上午</div><div><b>10:00</b> 退房，寄放行李<br>繼續滑雪或玩雪</div>
-      <div class="t">午餐</div><div>搭免費接駁到越後湯澤站<br>逛 <b>CoCoLo 湯澤</b>、買伴手禮</div>
-      <div class="t">下午</div><div>搭上越新幹線回東京，入住<b>日比谷美居</b></div>
+      <div class="t">上午</div><div><b>10:00</b> NASPA 退房，搭<b>免費接駁</b>到越後湯澤站，過夜包寄放車站置物櫃</div>
+      <div class="t">纜車</div><div>沿溫泉街步行約 10 分鐘到<b>湯澤高原纜車</b>，上山看雪景、喝咖啡</div>
+      <div class="t">午餐</div><div>下山回車站，從置物櫃取回過夜包<br>逛 <b>CoCoLo 湯澤</b>、吃午餐、買伴手禮</div>
+      <div class="t">下午</div><div>搭上越新幹線回東京，入住<b>日比谷美居</b>，領取寄放的大行李 ✅</div>
     </div>
+    <details class="more"><summary>天氣不佳時的備案</summary>
+      <ul><li>NASPA 10:00 退房後寄放行李，繼續滑雪或玩雪；或直接到越後湯澤站逛 CoCoLo 湯澤。</li></ul>
+    </details>
     <p class="src">2026/12/28 官網查證</p>
+  </div>
+
+  <div class="card kogen">
+    <h2>湯澤高原纜車 <span class="chip c-tent">尚未購票</span></h2>
+    <p class="hero-note">Yuzawa Kogen Ropeway・2/12（五）</p>
+    <div class="baths kogen-photos">
+      <figure class="wide">
+        <a href="img/yuzawakogen-ropeway.jpg" target="_blank" rel="noopener" aria-label="放大查看湯澤高原纜車車廂"><img src="img/yuzawakogen-ropeway.jpg" alt="湯澤高原纜車藍色密閉車廂與冬季雪山" width="1200" height="800" loading="lazy"></a>
+        <figcaption><b>大型密閉纜車車廂</b></figcaption>
+      </figure>
+      <figure class="wide">
+        <a href="img/yuzawakogen-summit.jpg" target="_blank" rel="noopener" aria-label="放大查看湯澤高原區雪景"><img src="img/yuzawakogen-summit.jpg" alt="從湯澤高原區眺望冬季雪山" width="1200" height="675" loading="lazy"></a>
+        <figcaption><b>高原區雪景</b></figcaption>
+      </figure>
+    </div>
+    <ul><li>不滑雪也能坐密閉纜車上山，看谷川連峰雪景、喝咖啡。</li></ul>
+    <details class="more"><summary>票價、時間與交通</summary>
+      <ul>
+        <li><b>166 人座</b>大型密閉箱型纜車，不用穿雪板、不用搭開放式吊椅，適合不滑雪的家人</li>
+        <li>直達海拔約 <b>1,000 公尺</b>的高原區</li>
+      </ul>
+      <h3>運行時間</h3>
+      <ul>
+        <li><b>08:40–17:00</b>，每小時 00／20／40 分發車</li>
+        <li>上山末班 <b>16:20</b></li>
+      </ul>
+      <h3>觀光來回票</h3>
+      <div class="price"><span>大人・現場</span><span class="v">¥3,500</span></div>
+      <div class="price"><span>大人・官網事先購票</span><span class="v">¥2,600–¥3,200</span></div>
+      <div class="note">1 位大人買來回票，可<b>免費帶 1 位未就學兒童</b>；第 2 位起收兒童價。</div>
+      <h3>選配・玩雪公園「ゆきあそびパーク」</h3>
+      <div class="price"><span>纜車＋玩雪公園套票<small>大人・現場</small></span><span class="v">¥4,900</span></div>
+      <div class="price"><span>4–6 歲兒童 1 日券<small>現場</small></span><span class="v">¥1,800</span></div>
+      <div class="note">2026/12/28 玩雪公園因積雪不足<b>尚未開放</b>，出發前請再確認。</div>
+      <h3>交通</h3>
+      <ul>
+        <li>越後湯澤站沿溫泉街<b>步行約 10 分鐘</b></li>
+        <li>或從 NASPA 搭 4 雪場共通接駁巴士，<b>¥100／趟</b>，小學生以下免費</li>
+      </ul>
+      <p class="src">2026/12/28 官網查證</p>
+    </details>
+    <div class="links">
+      <a class="btn" href="https://www.yuzawakogen.com/winter/tickets/" target="_blank" rel="noopener">官網票價・購票</a>
+      <a class="btn alt" href="https://www.yuzawakogen.com/winter/ropeway/" target="_blank" rel="noopener">看看實景・纜車官網</a>
+      <a class="btn alt" href="https://www.yuzawakogen.com/topics/winter-info-topics/" target="_blank" rel="noopener">官網營業公告</a>
+    </div>
   </div>
 
   <details class="card fold">
@@ -516,7 +574,7 @@ body.lightbox-open{overflow:hidden}
   <div class="card">
     <h2>東京日比谷美居 <span class="chip c-ok">已訂</span></h2>
     <ul>
-      <li>2/12 下午從 NASPA 新大谷搭上越新幹線回東京後入住</li>
+      <li>2/12 下午從越後湯澤搭上越新幹線回東京後入住</li>
       <li>✅ 入住時直接領取 2/11 寄放的大行李（2026/12/28 飯店回信確認）</li>
       <li>2/12–2/14，2 晚</li>
       <li>用第二張 <b>Stay Plus</b>（第 2 晚免費）</li>
