@@ -186,6 +186,35 @@ body.lightbox-open{overflow:hidden}
 #ski .kogen-photos figure+figure img{aspect-ratio:16/9}
 #ski .kogen-photos figcaption{padding:6px 10px}
 #ski .kogen-photos img{aspect-ratio:auto}
+/* airport transport */
+.air summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.air summary::-webkit-details-marker{display:none}
+.air summary:after{content:"＋";flex:none;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--ice);color:var(--night2);font-size:15px;font-weight:500}
+.air[open]>summary:after{content:"－"}
+.air[open]>summary{margin-bottom:10px}
+.air .fold-head{min-width:0;flex:1}
+.air summary h2{margin:0 0 3px}
+.air h2 .chip{white-space:nowrap;box-shadow:none}
+.air .sum{display:block;font-size:14px;line-height:1.5;color:#4B5E70}
+.air.fold{padding:12px 16px;overflow-wrap:anywhere}
+.air.nex{background:linear-gradient(135deg,#fff,#f2f8fd)}
+.air.ticket{background:linear-gradient(135deg,#fff,#fff8f1)}
+.air .tl{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;font-size:15px}
+.air .tl .t{color:#B86C3E;font-weight:700;font-size:14px}
+.air .tl b{color:var(--night)}
+.air .price small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.air .returns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 10px}
+.air .returns>div{border-radius:14px;padding:10px 12px;background:linear-gradient(150deg,#12304E,#1F4A70);color:#fff}
+.air .returns .time{display:block;font-family:"Noto Serif TC",serif;font-size:24px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.air .returns span{display:block;font-size:13px;line-height:1.5}
+.air .returns .time+.arr{color:#F2C9A8;margin-top:3px}
+.air .src a{color:var(--pick)}
+@media(max-width:350px){
+  .air.fold{padding:12px}
+  .air summary{gap:6px}
+  .air summary h2{font-size:17px;gap:3px 6px}
+  .air .tl{grid-template-columns:44px minmax(0,1fr);gap:10px 8px}
+}
 </style>
 </head>
 <body>
@@ -250,8 +279,9 @@ body.lightbox-open{overflow:hidden}
   </div>
 
   <details class="card fold todo">
-    <summary><h2>行前待辦 <span class="chip c-tent">3 項待辦</span></h2></summary>
+    <summary><h2>行前待辦 <span class="chip c-tent">4 項待辦</span></h2></summary>
     <ul class="tasks">
+      <li><span class="chip c-tent">尚未購票</span><div><b>1/9</b> 起可劃位：網路訂 N'EX 東京來回票（2 大人，尚未購買）</div></li>
       <li><span class="chip c-tent">尚未預約</span><div>LINE <a href="https://lin.ee/yoT9pRK" target="_blank" rel="noopener"><b>@455doelv</b></a> 詢問 2/11 下午或 2/12 上午雙板中文女教練</div></li>
       <li><span class="chip c-tent">待辦</span><div><b>1/28</b> 搶 NASPA 私人湯屋＋訂中信機場接送</div></li>
       <li><span class="chip c-tent">待確認</span><div>等 NASPA 飯店回信確認訂房／免費纜車券</div></li>
@@ -288,10 +318,38 @@ body.lightbox-open{overflow:hidden}
     <h2>去程機票 <span class="chip c-ok">已訂</span></h2>
     <ul>
       <li>華航 <b>CI104</b></li>
-      <li>桃園 <b>12:35</b> → 成田 <b>16:35</b></li>
-      <li>進城：N'EX 或 Skyliner</li>
+      <li>桃園 <b>12:35</b> → 成田第 2 航廈 <b>16:35</b></li>
     </ul>
   </div>
+  <details class="card fold air nex">
+    <summary><span class="fold-head"><h2>去程交通：N'EX</h2><span class="sum">成田機場 → 東京站 → 日比谷美居</span></span></summary>
+    <div class="tl">
+      <div class="t">16:35</div><div>華航抵達成田<b>第 2 航廈</b></div>
+      <div class="t">出關</div><div>約 <b>17:30</b> 出關<br>到<b>空港第2ビル</b>站<br>憑護照領 N'EX 票</div>
+      <div class="t">出關後</div><div>搭最近一班 <b>N'EX</b> 到東京站<br>車程約 <b>55–60 分鐘</b><br>全車對號座，有行李架</div>
+      <div class="t">東京站</div><div>搭一小段<b>計程車</b><br>到日比谷美居入住</div>
+    </div>
+  </details>
+
+  <details class="card fold air ticket">
+    <summary><span class="fold-head"><h2>N'EX 東京來回票 <span class="chip c-tent">尚未購票</span></h2><span class="sum">大人每位 ¥5,200，來回皆含</span></span></summary>
+    <div class="price"><span>大人來回票（建議購買）<small>單程買兩次 ¥6,280／人</small></span><span class="v">¥5,200／人</span></div>
+    <div class="total"><span>兩位大人合計</span><span class="v">¥10,400</span></div>
+    <p class="src">兩位大人共省 <b>¥2,160</b>；計程車費另計。</p>
+    <ul style="margin-top:10px">
+      <li>限<b>非日本護照</b>旅客使用</li>
+      <li><b>14 天內</b>去回程各一次<br>先機場 → 東京，再東京 → 機場</li>
+      <li>5 歲女兒坐大人腿上<b>免費</b><br>要自己一個座位需買<b>兒童票</b></li>
+      <li>可先在 <b>JR-EAST Train Reservation</b> 網路訂購<br>落地後到成田機場站憑護照領票</li>
+      <li><b>乘車日前一個月</b>開放劃位<br>2/9 的座位從 1/9 起可訂</li>
+    </ul>
+    <p class="src"><a href="https://www.jreast.co.jp/multi/pass/nex.html" target="_blank" rel="noopener">2026/12/29 JR 東日本官網查證</a></p>
+    <div class="links">
+      <a class="btn" href="https://www.eki-net.com/en/jreast-train-reservation/" target="_blank" rel="noopener">JR-EAST 網路訂票</a>
+      <a class="btn alt" href="https://www.jreast.co.jp/multi/pass/nex.html" target="_blank" rel="noopener">來回票官方說明</a>
+    </div>
+  </details>
+
   <div class="card">
     <h2>當晚住宿 <span class="chip c-ok">已訂</span></h2>
     <ul><li>東京日比谷美居，<a href="#d0209h">看住宿細節 ›</a></li></ul>
@@ -600,9 +658,27 @@ body.lightbox-open{overflow:hidden}
   <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/14（日）回台灣</span></nav>
   <div class="dhero"><img src="img/narita.jpg" alt="成田機場停機坪上的飛機" style="object-position:70% 50%"><span class="chip c-ok">已訂</span><div class="txt"><div class="d">2/14（日）</div><div class="w">回台灣</div></div></div>
   <p class="credit">照片：成田機場，Marek Ślusarczyk，CC BY 3.0</p>
+  <details class="card fold air nex">
+    <summary><span class="fold-head"><h2>回程交通：N'EX</h2><span class="sum">日比谷美居 → 東京站 → 成田機場</span></span></summary>
+    <div class="tl">
+      <div class="t">退房</div><div>日比谷美居退房</div>
+      <div class="t">上午</div><div>10 點多搭<b>計程車</b>到東京站</div>
+    </div>
+    <div class="returns">
+      <div><span>東京站發車</span><b class="time">10:33</b><span class="arr">約 11:25 到成田</span></div>
+      <div><span>東京站發車</span><b class="time">11:03</b><span class="arr">約 11:55 到成田</span></div>
+    </div>
+    <div class="tl">
+      <div class="t">到機場</div><div>成田<b>第 2 航廈</b>辦理華航報到</div>
+      <div class="t">14:35</div><div>華航起飛回桃園</div>
+    </div>
+    <div class="note">以上為<b>平日班表</b>；2/14 是週日，班次可能小有差異，出發前要再確認。</div>
+    <p class="src">使用 N'EX 東京來回票<br>2026/12/29 查證</p>
+  </details>
+
   <div class="card">
     <h2>回程機票 <span class="chip c-ok">已訂</span></h2>
-    <ul><li>華航</li><li>成田 <b>14:35</b> → 桃園 <b>17:45</b></li></ul>
+    <ul><li>華航</li><li>成田第 2 航廈 <b>14:35</b> → 桃園 <b>17:45</b></li></ul>
   </div>
   <div class="pager"><a href="#d0213">‹ 2/13 自由行</a><a class="next" href="#">回行程總覽</a></div>
 </section>
