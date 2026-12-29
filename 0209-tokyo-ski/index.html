@@ -222,6 +222,16 @@ body.lightbox-open{overflow:hidden}
   .air summary h2{font-size:17px;gap:3px 6px}
   .air .tl{grid-template-columns:44px minmax(0,1fr);gap:10px 8px}
 }
+/* Tokyo days */
+#d0210 .air .tl,#d0213 .air .tl{grid-template-columns:43px minmax(0,1fr);column-gap:7px}
+#d0210 .air .tl .t,#d0213 .air .tl .t{white-space:nowrap}
+.tokyo-photo{margin:8px 0 12px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff}
+.tokyo-photo img{display:block;width:100%;height:auto;max-height:360px;object-fit:cover}
+.tokyo-photo figcaption{padding:7px 10px}
+.tokyo-photo figcaption b{display:block;font-size:13.5px;color:var(--night2)}
+.tokyo-photo figcaption span{display:block;font-size:11.5px;color:var(--mute)}
+.tokyo-photo figcaption a{color:var(--mute)}
+.via{display:block;color:#4B5E70;font-size:13.5px}
 </style>
 </head>
 <body>
@@ -260,10 +270,10 @@ body.lightbox-open{overflow:hidden}
       <span class="txt"><span class="d">2/9–2/11</span><span class="w">日比谷美居</span></span>
     </a>
 
-    <a class="tile ill city" href="#d0210">
-      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l4-2v14"/><path d="M9 21V4l6 3v14"/><path d="M15 21v-9l4 2v7"/><path d="M11.5 9h1M11.5 12h1M11.5 15h1"/></svg></span>
-      <span class="chip c-plan">未排</span>
-      <span class="txt"><span class="d">2/10</span><span class="w">東京自由行</span></span>
+    <a class="tile" href="#d0210">
+      <img src="img/anitouch-capybara.jpg" alt="Anitouch 東京巨蛋城的水豚" width="1200" height="800" loading="lazy">
+      <span class="chip c-pick">已排入</span>
+      <span class="txt"><span class="d">2/10</span><span class="w">Anitouch 動物互動</span></span>
     </a>
 
     <a class="tile ill warm" href="#d0212h">
@@ -273,9 +283,9 @@ body.lightbox-open{overflow:hidden}
     </a>
 
     <a class="tile" href="#d0213">
-      <img src="img/tokyo-winter.jpg" alt="冬天晴空下的東京晴空塔" width="1100" height="620" loading="lazy">
-      <span class="chip c-plan">未排</span>
-      <span class="txt"><span class="d">2/13</span><span class="w">東京自由行</span></span>
+      <img src="img/ginza-pedestrian.jpg" alt="銀座中央通步行者天國" width="1120" height="720" loading="lazy">
+      <span class="chip c-pick">已排入</span>
+      <span class="txt"><span class="d">2/13</span><span class="w">玩具店＋木村家＋銀座</span></span>
     </a>
 
     <a class="tile" href="#d0214">
@@ -286,14 +296,14 @@ body.lightbox-open{overflow:hidden}
   </div>
 
   <details class="card fold todo">
-    <summary><h2>行前待辦 <span class="chip c-tent">5 項待辦</span></h2></summary>
+    <summary><h2>行前待辦 <span class="chip c-tent">6 項待辦</span></h2></summary>
     <ul class="tasks">
       <li><span class="chip c-tent">尚未購票</span><div><b>1/9</b> 起可劃位：網路訂 N'EX 東京來回票（2 大人，尚未購買）</div></li>
       <li><span class="chip c-tent">待辦</span><div><b>1/28</b> 搶 NASPA 私人湯屋＋訂中信機場接送</div></li>
       <li><span class="chip c-tent">待確認</span><div>等 NASPA 飯店回信確認訂房</div></li>
       <li><span class="chip c-tent">尚未預約</span><div><b>2/10 15:00 前</b>線上預約 2/11 <b>18:00</b> 夜間雪地履帶車</div></li>
       <li><span class="chip c-tent">尚未預約</span><div>預約 2/12 石打丸山圓頂帳篷，建議 <b>12:40–13:40</b>（尚未預約）</div></li>
-      <li><span class="chip c-plan">選配</span><div>視天氣決定是否網路預購石打丸山纜車與相關票券（尚未購票）</div></li>
+      <li><span class="chip c-tent">尚未購票</span><div><b>2/11</b> 確認天氣後，在 <a href="https://www.klook.com/zh-TW/search/result/?query=%E7%9F%B3%E6%89%93%E4%B8%B8%E5%B1%B1" target="_blank" rel="noopener">Klook</a> 買 2 張石打丸山成人纜車票（已設提醒，尚未購買）<br>Klook 若沒有女兒的票，現場買兒童票 <b>¥1,500</b></div></li>
       <li class="done"><span class="chip c-ok">已確認</span><div>✅ 日比谷美居已回信確認：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取。去越後湯澤搭新幹線只要帶輕裝過夜包。<span class="src" style="display:block">2026/12/28 飯店回信確認</span></div></li>
     </ul>
   </details>
@@ -306,9 +316,13 @@ body.lightbox-open{overflow:hidden}
       石打丸山：<a href="https://ishiuchi.or.jp/tips/snowterrace/en/" target="_blank" rel="noopener">石打丸山官網</a><br>
       成田機場：Marek Ślusarczyk，CC BY 3.0<br>
       日比谷公園（冬）：Kakidai，CC BY-SA 3.0<br>
-      東京晴空塔（冬）：VaneTrz20，CC0<br>
       上越新幹線 E7 系：Toki200，CC BY-SA 4.0<br>
-      湯澤中里滑雪場：Abasaa，公有領域
+      湯澤中里滑雪場：Abasaa，公有領域<br>
+      Anitouch 東京巨蛋城：<a href="https://www.tokyodomecity.anitouch.com/" target="_blank" rel="noopener">Anitouch 官網</a><br>
+      東京巨蛋城：<a href="https://commons.wikimedia.org/wiki/File:Tokyo_Dome_City_Ferris_Wheel.jpg" target="_blank" rel="noopener">Lucas Garron，CC0</a><br>
+      博品館 TOY PARK：<a href="https://www.hakuhinkan.co.jp/toypark/%e5%8d%9a%e5%93%81%e9%a4%a8toy-park%e9%8a%80%e5%ba%a7%e6%9c%ac%e5%ba%97/" target="_blank" rel="noopener">博品館官網</a><br>
+      銀座步行者天國：<a href="https://www.ginza.jp/townguide/pedestrian-zone" target="_blank" rel="noopener">銀座官方網站</a><br>
+      銀座木村家：<a href="https://www.ginzakimuraya.jp/cafe-kimuraya/" target="_blank" rel="noopener">銀座木村家官網</a>
     </details>
   </footer>
 </main>
@@ -334,7 +348,7 @@ body.lightbox-open{overflow:hidden}
       <div class="t">16:35</div><div>華航抵達成田<b>第 2 航廈</b></div>
       <div class="t">出關</div><div>約 <b>17:30</b> 出關<br>到<b>空港第2ビル</b>站<br>憑護照領 N'EX 票</div>
       <div class="t">出關後</div><div>搭最近一班 <b>N'EX</b> 到東京站<br>車程約 <b>55–60 分鐘</b><br>全車對號座，有行李架</div>
-      <div class="t">東京站</div><div>搭一小段<b>計程車</b><br>到日比谷美居入住</div>
+      <div class="t">東京站</div><div>搭<b>計程車約 5 分鐘</b><br>約 <b>19:00</b> 到日比谷美居入住</div>
     </div>
   </details>
 
@@ -355,6 +369,14 @@ body.lightbox-open{overflow:hidden}
       <a class="btn" href="https://www.eki-net.com/en/jreast-train-reservation/" target="_blank" rel="noopener">JR-EAST 網路訂票</a>
       <a class="btn alt" href="https://www.jreast.co.jp/multi/pass/nex.html" target="_blank" rel="noopener">來回票官方說明</a>
     </div>
+  </details>
+
+  <details class="card fold air">
+    <summary><span class="fold-head"><h2>抵達當晚</h2><span class="sum">約 19:00 到飯店，附近吃晚餐後休息</span></span></summary>
+    <div class="tl"><div class="t">約19:00</div><div>日比谷美居辦入住，放好行李</div>
+      <div class="t">晚餐</div><div>從飯店<b>步行</b>到附近餐廳吃飯，再<b>步行</b>回飯店</div>
+      <div class="t">晚上</div><div>回飯店休息</div></div>
+    <p class="src">計程車時間：<a href="https://www.mercure-tokyo-hibiya.com/ja/" target="_blank" rel="noopener">日比谷美居官網</a>・2026/12/29 查證</p>
   </details>
 
   <div class="card">
@@ -395,14 +417,61 @@ body.lightbox-open{overflow:hidden}
       <li>12 歲以下、與大人同床的小孩早餐免費</li>
     </ul>
   </div>
-  <div class="pager"><a href="#d0209f">‹ 2/9 飛東京</a><a class="next" href="#d0210">2/10 自由行 ›</a></div>
+  <div class="pager"><a href="#d0209f">‹ 2/9 飛東京</a><a class="next" href="#d0210">2/10 Anitouch ›</a></div>
 </section>
 
 <!-- 2/10 -->
-<section class="detail wrap" id="d0210" data-title="2/10 東京自由行">
-  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/10（三）東京自由行</span></nav>
-  <div class="dhero ill city"><span class="ico" aria-hidden="true" style="position:absolute;right:0;top:10px;width:150px;height:150px;opacity:.25;color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9l4-2v14"/><path d="M9 21V4l6 3v14"/><path d="M15 21v-9l4 2v7"/></svg></span><span class="chip c-plan">未排</span><div class="txt"><div class="d">2/10（三）</div><div class="w">東京自由行</div></div></div>
-  <div class="card"><h2>東京自由行，慢慢玩</h2></div>
+<section class="detail wrap" id="d0210" data-title="2/10 Anitouch 動物互動">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/10（三）Anitouch</span></nav>
+  <div class="dhero"><img src="img/anitouch-capybara.jpg" alt="Anitouch 東京巨蛋城的水豚"><div class="txt"><div class="d">2/10（三）</div><div class="w">Anitouch 動物互動</div></div></div>
+  <p class="credit">照片：Anitouch 東京巨蛋城官網</p>
+
+  <details class="card fold air nex">
+    <summary><span class="fold-head"><h2>當天行程</h2><span class="sum">直達地鐵來回去玩，下午回飯店休息</span></span></summary>
+    <div class="tl"><div class="t">10:00</div><div>約 10:00 從日比谷美居出發<br>步行 3 分鐘到<b>內幸町站 A5 出口</b></div>
+      <div class="t">去程</div><div>搭<b>都營三田線</b>往西高島平方向<br>直達<b>水道橋站</b>，約 9 分鐘，A2 出口出站<br>再步行到黃色大樓 1 樓</div>
+      <div class="t">10:30</div><div><b>Anitouch</b> 現場買票，和動物互動</div>
+      <div class="t">午餐</div><div>步行到<b>東京巨蛋城</b>內的餐廳吃飯</div>
+      <div class="t">回程</div><div>步行回水道橋站<br>搭<b>都營三田線</b>反方向直達<b>內幸町站</b>，約 9 分鐘<br>從 A5 出口步行 3 分鐘回日比谷美居</div>
+      <div class="t">下午</div><div>休息，整理明天的過夜包</div></div>
+    <div class="price"><span>地鐵來回票<small>大人單程 ¥220 × 2 人 × 來回<br>女兒免費</small></span><span class="v">¥880</span></div>
+    <p class="src">2026/12/29 查證・日本時間</p>
+  </details>
+
+  <details class="card fold air ticket">
+    <summary><span class="fold-head"><h2>Anitouch 東京巨蛋城 <span class="chip c-tent">尚未購票</span></h2><span class="sum">室內互動動物園，三人門票 ¥5,200</span></span></summary>
+<figure class="tokyo-photo"><a href="img/anitouch-lemur.jpg" target="_blank" rel="noopener"><img src="img/anitouch-lemur.jpg" alt="Anitouch 的狐猴" width="804" height="642" loading="lazy"></a><figcaption><b>園內動物：狐猴</b><span>照片：Anitouch 東京巨蛋城官網</span></figcaption></figure>
+    <ul>
+      <li>室內場館，有 <b>50 種以上</b>動物</li>
+      <li>進入水豚和狐猴區，摸水豚、看水豚泡在古典浴缸裡，也可以讓鸚鵡停在手上</li>
+      <li>還有天竺鼠、兔子、樹懶、狐獴</li>
+      <li>位置：東京巨蛋城<b>黃色大樓（黄色いビル）1 樓</b></li>
+      <li>週三營業 <b>10:30–19:00</b></li>
+    </ul>
+    <div class="price"><span>平日門票<small>大人 ¥2,000 × 2<br>4 歲至小學生 ¥1,200 × 1</small></span><span class="v">¥5,200</span></div>
+    <div class="price"><span>餵食券・選購<small>6 張</small></span><span class="v">¥1,000</span></div>
+    <ul style="margin-top:8px">
+      <li><b>不接受預約</b>，現場購票</li>
+      <li>不限參觀時間，人多時可能限時</li>
+      <li>原則上<b>不能再次入園</b>，離開後再去吃午餐</li>
+    </ul>
+    <div class="note">部分動物不能摸；狐猴可能跳到小朋友身上。</div>
+    <p class="src">2026/12/29 官網查證</p>
+    <div class="links"><a class="btn" href="https://www.tokyodomecity.anitouch.com/" target="_blank" rel="noopener">看看實景・Anitouch 官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%A2%E3%83%8B%E3%82%BF%E3%83%83%E3%83%81%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3" target="_blank" rel="noopener">Google Maps</a></div>
+  </details>
+
+  <details class="card fold air">
+    <summary><span class="fold-head"><h2>東京巨蛋城・午餐</h2><span class="sum">東京巨蛋旁的遊樂商圈，吃飯或逛逛</span></span></summary>
+<figure class="tokyo-photo"><a href="img/tokyo-dome-city.jpg" target="_blank" rel="noopener"><img src="img/tokyo-dome-city.jpg" alt="東京巨蛋城夜間摩天輪" width="1200" height="770" loading="lazy"></a><figcaption><b>東京巨蛋城摩天輪</b><span>照片：<a href="https://commons.wikimedia.org/wiki/File:Tokyo_Dome_City_Ferris_Wheel.jpg" target="_blank" rel="noopener">Lucas Garron，CC0</a></span></figcaption></figure>
+    <ul>
+      <li>就在 Anitouch 周圍，從 Anitouch <b>步行</b>過去</li>
+      <li>東京巨蛋旁有許多餐廳和咖啡店，可以選一家吃午餐</li>
+      <li>也有雲霄飛車等遊樂設施和摩天輪，想玩可以另外買票</li>
+    </ul>
+    <p class="src">2026/12/29 查證・日本時間</p>
+    <div class="links"><a class="btn" href="https://www.tokyo-dome.co.jp/" target="_blank" rel="noopener">看看實景・東京巨蛋城官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0%E3%82%B7%E3%83%86%E3%82%A3" target="_blank" rel="noopener">Google Maps</a></div>
+  </details>
+
   <div class="pager"><a href="#d0209h">‹ 日比谷美居</a><a class="next" href="#ski">玩雪主軸 ›</a></div>
 </section>
 
@@ -429,7 +498,8 @@ body.lightbox-open{overflow:hidden}
     <h2>2/11（四）東京 → NASPA 新大谷</h2>
     <div class="tl">
       <div class="t">出發</div><div>大行李寄放日比谷美居 ✅<br>搭新幹線只帶<b>輕裝過夜包</b></div>
-      <div class="t">上午</div><div>東京站 → 越後湯澤<br><b>上越新幹線</b>約 80 分鐘</div>
+      <div class="t">上午</div><div>日比谷美居<b>步行 3 分鐘</b>到 JR 新橋<b>日比谷口</b><br>搭 <b>JR 山手線約 4 分鐘</b>到東京站</div>
+      <div class="t">新幹線</div><div>東京站 → 越後湯澤<br><b>上越新幹線</b>約 80 分鐘</div>
       <div class="t">抵達</div><div>搭<b>免費藍色接駁車</b>約 3 分鐘<br>到飯店先寄放行李</div>
       <div class="t">午間</div><div>約 <b>13:00</b> 到 <b>Pingu Kids Garden</b> 玩雪盆</div>
       <div class="t">下午</div><div>14:30 起穿插玩：<br><b>雪上橡皮艇</b>、<b>親子雪上摩托車</b><br>皆限現場報名</div>
@@ -463,8 +533,9 @@ body.lightbox-open{overflow:hidden}
       <div class="t">12:40</div><div><b>圓頂帳篷</b>吃午餐，至 13:40<br>尚未預約</div>
       <div class="t">下山</div><div>13:40 後再玩雪一下<br>約 14:05 三人一起搭纜車下山</div>
       <div class="t">14:45</div><div>中央口搭免費接駁車<br><b>15:02</b> 到越後湯澤站東口，取回過夜包</div>
-      <div class="t">回程</div><div>可順逛 <b>CoCoLo</b> 買伴手禮<br>搭<b>上越新幹線</b>回東京</div>
-      <div class="t">傍晚</div><div>抵達東京，入住<b>日比谷美居</b>，領取寄放的大行李 ✅</div>
+      <div class="t">回程</div><div>可順逛 <b>CoCoLo</b> 買伴手禮<br>從越後湯澤站搭<b>上越新幹線</b>到東京站</div>
+      <div class="t">傍晚</div><div>東京站搭 <b>JR 山手線約 4 分鐘</b>到新橋<br>從<b>日比谷口</b>步行 3 分鐘到日比谷美居<br>累的話，從東京站直接搭計程車</div>
+      <div class="t">晚上</div><div>日比谷美居入住，領取寄放的大行李 ✅<br>步行到附近吃晚餐，再步行回飯店</div>
     </div>
     <div class="note">退房接駁較趕：請先收好行李，提早辦退房，搭 NASPA <b>10:00</b> 的接駁車（10:10 到站西口）。</div>
     <details class="more"><summary>錯過班次與天氣不佳備案</summary>
@@ -641,7 +712,7 @@ body.lightbox-open{overflow:hidden}
     <div class="links"><a class="btn alt" href="https://www.naspa.co.jp/poolspa/spa/" target="_blank" rel="noopener">看看實景・溫泉與預約</a></div>
   </details>
 
-  <div class="pager"><a href="#d0210">‹ 2/10 自由行</a><a class="next" href="#d0212h">2/12 回東京 ›</a></div>
+  <div class="pager"><a href="#d0210">‹ 2/10 Anitouch</a><a class="next" href="#d0212h">2/12 回東京 ›</a></div>
 </section>
 
 <!-- 2/12-2/14 Mercure -->
@@ -651,7 +722,7 @@ body.lightbox-open{overflow:hidden}
   <div class="card">
     <h2>東京日比谷美居 <span class="chip c-ok">已訂</span></h2>
     <ul>
-      <li>2/12 下午從越後湯澤搭上越新幹線，傍晚抵達東京後入住</li>
+      <li>2/12 下午從越後湯澤搭上越新幹線，東京站轉 JR 山手線到新橋，步行 3 分鐘到飯店（或從東京站搭計程車），傍晚入住</li>
       <li>✅ 入住時直接領取 2/11 寄放的大行李（2026/12/28 飯店回信確認）</li>
       <li>2/12–2/14，2 晚</li>
       <li>用第二張 <b>Stay Plus</b>（第 2 晚免費）</li>
@@ -660,15 +731,71 @@ body.lightbox-open{overflow:hidden}
     </ul>
     <div class="links"><a class="btn" href="https://www.mercure-tokyo-hibiya.com/ja/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>看看實景・飯店官網</a></div>
   </div>
-  <div class="pager"><a href="#ski">‹ 玩雪主軸</a><a class="next" href="#d0213">2/13 自由行 ›</a></div>
+  <div class="pager"><a href="#ski">‹ 玩雪主軸</a><a class="next" href="#d0213">2/13 銀座 ›</a></div>
 </section>
 
 <!-- 2/13 -->
-<section class="detail wrap" id="d0213" data-title="2/13 東京自由行">
-  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/13（六）東京自由行</span></nav>
-  <div class="dhero"><img src="img/tokyo-winter.jpg" alt="冬天晴空下的東京晴空塔"><span class="chip c-plan">未排</span><div class="txt"><div class="d">2/13（六）</div><div class="w">東京自由行</div></div></div>
-  <p class="credit">照片：東京晴空塔（冬），VaneTrz20，CC0</p>
-  <div class="card"><h2>東京自由行，慢慢玩</h2></div>
+<section class="detail wrap" id="d0213" data-title="2/13 玩具店＋銀座逛街">
+  <nav class="bar"><a class="back" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>行程</a><span class="bt">2/13（六）銀座</span></nav>
+  <div class="dhero"><img src="img/ginza-pedestrian.jpg" alt="銀座中央通步行者天國"><div class="txt"><div class="d">2/13（六）</div><div class="w">玩具店＋銀座逛街</div></div></div>
+  <p class="credit">照片：銀座官方網站</p>
+
+  <details class="card fold air nex">
+    <summary><span class="fold-head"><h2>當天行程</h2><span class="sum">全程步行逛玩具店、木村家和銀座</span></span></summary>
+    <div class="tl"><div class="t">10:45</div><div>約 10:45 從日比谷美居出發，<b>穿過新橋站步行</b>到博品館 TOY PARK，估計約 10 分鐘</div>
+      <div class="t">11:00</div><div><b>博品館 TOY PARK</b> 逛 1–4 樓玩具店</div>
+      <div class="t">午餐</div><div>約 12:00，從博品館沿中央通<b>步行約 8 分鐘</b>（約 600 公尺）到<b>銀座木村家</b>，在 2 樓喫茶木村家吃午餐</div>
+      <div class="t">午餐後</div><div><b>步行</b>逛中央通步行者天國和銀座百貨公司</div>
+      <div class="t">伴手禮</div><div><b>步行</b>回銀座木村家 1 樓，買豆沙包</div>
+      <div class="t">回程</div><div>從銀座木村家<b>步行</b>回日比谷美居<br>約 1 公里，約 13 分鐘</div></div>
+    <p class="src">2026/12/29 查證・日本時間</p>
+  </details>
+
+  <details class="card fold air ticket">
+    <summary><span class="fold-head"><h2>博品館 TOY PARK</h2><span class="sum">四層樓玩具店，4 樓有軌道賽車</span></span></summary>
+<figure class="tokyo-photo"><a href="img/hakuhinkan.jpg" target="_blank" rel="noopener"><img src="img/hakuhinkan.jpg" alt="博品館 TOY PARK 銀座本店外觀" width="1030" height="554" loading="lazy"></a><figcaption><b>博品館 TOY PARK 銀座本店</b><span>照片：博品館官網</span></figcaption></figure>
+    <ul>
+      <li><b>11:00–20:00</b>，共 4 層樓，可看玩具、玩偶、角色商品和遊戲</li>
+      <li><b>4 樓</b>有軌道賽車，可以操控小賽車比賽</li>
+      <li><b>4 樓</b>魔術區在特定日期有魔術師表演。以 2026 年 12 月為例，銀座店表演時間是 <b>12:30–18:00</b>，上午去可能看不到</li>
+    </ul>
+    <p class="src">2026/12/29 <a href="https://www.hakuhinkan.co.jp/toypark/%e5%8d%9a%e5%93%81%e9%a4%a8toy-park%e9%8a%80%e5%ba%a7%e6%9c%ac%e5%ba%97/" target="_blank" rel="noopener">官網</a>及 <a href="https://www.hakuhinkan.co.jp/toypark/feature/%e3%83%9e%e3%82%b8%e3%83%83%e3%82%af%e3%83%91%e3%83%95%e3%82%a9%e3%83%bc%e3%83%9e%e3%83%b3%e3%82%b9/" target="_blank" rel="noopener">魔術表演公告</a>查證</p>
+    <div class="links"><a class="btn" href="https://www.hakuhinkan.co.jp/toypark/%e5%8d%9a%e5%93%81%e9%a4%a8toy-park%e9%8a%80%e5%ba%a7%e6%9c%ac%e5%ba%97/" target="_blank" rel="noopener">看看實景・博品館官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8D%9A%E5%93%81%E9%A4%A8TOY%20PARK%20%E9%8A%80%E5%BA%A7%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">Google Maps</a></div>
+  </details>
+
+  <details class="card fold air">
+    <summary><span class="fold-head"><h2>銀座木村家・午餐</h2><span class="sum">2 樓吃三明治和甜點，1 樓買豆沙包</span></span></summary>
+<figure class="tokyo-photo"><a href="img/kimuraya-cafe.jpg" target="_blank" rel="noopener"><img src="img/kimuraya-cafe.jpg" alt="喫茶木村家窗邊的豆沙包與銀座街景" width="1200" height="903" loading="lazy"></a><figcaption><b>喫茶木村家窗邊座位</b><span>照片：銀座木村家官網</span></figcaption></figure>
+    <ul>
+      <li>地址：銀座 4-5-7</li>
+      <li><b>2 樓喫茶木村家</b>：<b>10:00–20:00</b>，最後點餐 19:00，可坐窗邊看銀座</li>
+      <li>午餐可吃三明治：綜合三明治 <b>¥1,500</b>、炸蝦三明治 <b>¥2,000</b></li>
+      <li>甜點可選豆沙包配飲料套餐 <b>¥1,390</b>，或店內限定水果三明治（丹麥麵包有浸蘭姆酒）</li>
+      <li><b>不接受預約</b>，現場候位；可刷卡或用交通 IC 卡</li>
+      <li>早午餐和每週限定午餐<b>只在平日供應</b></li>
+    </ul>
+    <h3>1 樓麵包店</h3>
+    <ul>
+      <li><b>10:00–20:00</b>，逛完回來買豆沙包</li>
+      <li>盒裝<b>五色豆沙包（五色あんぱん）</b>約可保存 5 天</li>
+    </ul>
+    <p class="src">2026/12/29 銀座木村家官網查證</p>
+    <div class="links"><a class="btn" href="https://www.ginzakimuraya.jp/cafe-kimuraya/" target="_blank" rel="noopener">看看實景・喫茶木村家官網</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8A%80%E5%BA%A7%E6%9C%A8%E6%9D%91%E5%AE%B6" target="_blank" rel="noopener">Google Maps</a></div>
+  </details>
+
+  <details class="card fold air">
+    <summary><span class="fold-head"><h2>銀座中央通＋百貨公司</h2><span class="sum">週末下午封街，走在馬路上逛銀座</span></span></summary>
+<figure class="tokyo-photo"><a href="img/ginza-pedestrian.jpg" target="_blank" rel="noopener"><img src="img/ginza-pedestrian.jpg" alt="銀座中央通步行者天國的行人" width="1120" height="720" loading="lazy"></a><figcaption><b>銀座中央通步行者天國</b><span>照片：銀座官方網站</span></figcaption></figure>
+    <ul>
+      <li>從銀座木村家<b>步行</b>出來，沿中央通慢慢逛</li>
+      <li>中央通 1–8 丁目，冬季週六、週日及假日 <b>12:00–17:00</b> 禁止車輛通行</li>
+      <li>途中可走進銀座百貨公司，逛服飾、雜貨或買伴手禮</li>
+      <li>天氣惡劣時可能取消</li>
+    </ul>
+    <p class="src">2026/12/29 銀座官方網站查證</p>
+    <div class="links"><a class="btn" href="https://www.ginza.jp/townguide/pedestrian-zone" target="_blank" rel="noopener">看看實景・銀座官方網站</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%8A%80%E5%BA%A7%20%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A" target="_blank" rel="noopener">Google Maps</a></div>
+  </details>
+
   <div class="pager"><a href="#d0212h">‹ 日比谷美居</a><a class="next" href="#d0214">2/14 回台灣 ›</a></div>
 </section>
 
@@ -684,22 +811,22 @@ body.lightbox-open{overflow:hidden}
       <div class="t">上午</div><div>10 點多搭<b>計程車</b>到東京站</div>
     </div>
     <div class="returns">
-      <div><span>東京站發車</span><b class="time">10:33</b><span class="arr">約 11:25 到成田</span></div>
-      <div><span>東京站發車</span><b class="time">11:03</b><span class="arr">約 11:55 到成田</span></div>
+      <div><span>東京站發車</span><b class="time">10:33</b><span class="arr">11:23 到成田</span></div>
+      <div><span>東京站發車</span><b class="time">11:03</b><span class="arr">11:53 到成田</span></div>
     </div>
     <div class="tl">
       <div class="t">到機場</div><div>成田<b>第 2 航廈</b>辦理華航報到</div>
       <div class="t">14:35</div><div>華航起飛回桃園</div>
     </div>
-    <div class="note">以上為<b>平日班表</b>；2/14 是週日，班次可能小有差異，出發前要再確認。</div>
-    <p class="src">使用 N'EX 東京來回票<br>2026/12/29 查證</p>
+    <p class="src">已核對目前的<b>週末及假日班表</b>，出發前仍請再確認。</p>
+    <p class="src">使用 N'EX 東京來回票<br>2026/12/29 查證・<a href="https://jr-group.jp/nex-timetable/" target="_blank" rel="noopener">N'EX 時刻表</a></p>
   </details>
 
   <div class="card">
     <h2>回程機票 <span class="chip c-ok">已訂</span></h2>
     <ul><li>華航</li><li>成田第 2 航廈 <b>14:35</b> → 桃園 <b>17:45</b></li></ul>
   </div>
-  <div class="pager"><a href="#d0213">‹ 2/13 自由行</a><a class="next" href="#">回行程總覽</a></div>
+  <div class="pager"><a href="#d0213">‹ 2/13 銀座</a><a class="next" href="#">回行程總覽</a></div>
 </section>
 
 </div>
