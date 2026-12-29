@@ -183,12 +183,16 @@ body.lightbox-open{overflow:hidden}
 #ski .tl{grid-template-columns:minmax(44px,max-content) minmax(0,1fr)}
 @media(max-width:350px){#ski .tl{gap:6px 8px}#ski .baths figcaption{padding:6px 8px}#ski .card{overflow-wrap:anywhere}}
 #ski .src a{color:var(--pick)}
-.kogen{background:linear-gradient(135deg,#fff,#f2f8fd)}
-#ski .kogen-photos{margin-top:10px;margin-bottom:10px}
-#ski .kogen-photos .wide{grid-column:1 / -1}
-#ski .kogen-photos figure+figure img{aspect-ratio:16/9}
-#ski .kogen-photos figcaption{padding:6px 10px}
-#ski .kogen-photos img{aspect-ratio:auto}
+.ishiuchi{background:linear-gradient(135deg,#fff,#f2f8fd)}
+#ski .ishiuchi-photos{margin-top:10px;margin-bottom:10px}
+#ski .ishiuchi-photos .wide{grid-column:1 / -1}
+#ski .ishiuchi-photos figure+figure img{aspect-ratio:16/9}
+#ski .ishiuchi-photos figcaption{padding:6px 10px}
+#ski .ishiuchi-photos img{aspect-ratio:auto}
+#ski .ishiuchi-photos figure:not(.wide) img{aspect-ratio:4/3}
+#ski .tl .t{white-space:nowrap}
+#ski .ishiuchi{overflow-wrap:anywhere}
+
 /* airport transport */
 .air summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
 .air summary::-webkit-details-marker{display:none}
@@ -241,7 +245,7 @@ body.lightbox-open{overflow:hidden}
       <img src="img/naspa.jpg" alt="NASPA 新大谷飯店與後方滑雪場的雪景" width="1200" height="900">
       <span class="star">★ 玩雪主軸</span>
       <span class="chip c-ok">已訂</span>
-      <span class="txt"><span class="d">2/11–2/12</span><span class="w">玩雪＋溫泉・2/12 爸爸滑單板</span></span>
+      <span class="txt"><span class="d">2/11–2/12</span><span class="w">NASPA 玩雪溫泉・2/12 石打丸山</span></span>
     </a>
 
     <a class="tile" href="#d0209f">
@@ -282,23 +286,24 @@ body.lightbox-open{overflow:hidden}
   </div>
 
   <details class="card fold todo">
-    <summary><h2>行前待辦 <span class="chip c-tent">4 項待辦</span></h2></summary>
+    <summary><h2>行前待辦 <span class="chip c-tent">5 項待辦</span></h2></summary>
     <ul class="tasks">
       <li><span class="chip c-tent">尚未購票</span><div><b>1/9</b> 起可劃位：網路訂 N'EX 東京來回票（2 大人，尚未購買）</div></li>
       <li><span class="chip c-tent">待辦</span><div><b>1/28</b> 搶 NASPA 私人湯屋＋訂中信機場接送</div></li>
       <li><span class="chip c-tent">待確認</span><div>等 NASPA 飯店回信確認訂房</div></li>
       <li><span class="chip c-tent">尚未預約</span><div><b>2/10 15:00 前</b>線上預約 2/11 <b>18:00</b> 夜間雪地履帶車</div></li>
-      <li><span class="chip c-plan">選配</span><div>視天氣決定是否為媽媽官網預購湯澤高原纜車來回票（尚未購票）；爸爸的 4 小時纜車券當天到櫃檯買</div></li>
+      <li><span class="chip c-tent">尚未預約</span><div>預約 2/12 石打丸山圓頂帳篷，建議 <b>12:40–13:40</b>（尚未預約）</div></li>
+      <li><span class="chip c-plan">選配</span><div>視天氣決定是否網路預購石打丸山票券（尚未購票）；爸爸的 4 小時纜車券當天到櫃檯買</div></li>
       <li class="done"><span class="chip c-ok">已確認</span><div>✅ 日比谷美居已回信確認：2/11 退房後可寄放大行李過夜，2/12 回來入住直接領取。去越後湯澤搭新幹線只要帶輕裝過夜包。<span class="src" style="display:block">2026/12/28 飯店回信確認</span></div></li>
     </ul>
   </details>
 
   <footer>
     <div class="st">給朋友參考的行程，5 晚住宿皆已訂妥；其他費用以現場為準。</div>
-    NASPA、湯澤高原資訊：2026/12/28–12/29 官網查證
+    NASPA、石打丸山資訊：2026/12/28–12/29 官網查證
     <details><summary>照片來源</summary>
       NASPA 新大谷及私人湯屋：NASPA 新大谷官網<br>
-      湯澤高原纜車：<a href="https://www.yuzawakogen.com/winter/ropeway/" target="_blank" rel="noopener">湯澤高原官網</a><br>
+      石打丸山：<a href="https://ishiuchi.or.jp/tips/snowterrace/en/" target="_blank" rel="noopener">石打丸山官網</a><br>
       成田機場：Marek Ślusarczyk，CC BY 3.0<br>
       日比谷公園（冬）：Kakidai，CC BY-SA 3.0<br>
       東京晴空塔（冬）：VaneTrz20，CC0<br>
@@ -447,84 +452,93 @@ body.lightbox-open{overflow:hidden}
   </div>
 
   <div class="card">
-    <h2>2/12（五）NASPA 新大谷 → 東京</h2>
+    <h2>2/12（五）石打丸山 → 東京</h2>
     <div class="tl">
       <div class="t">早餐</div><div>大人已含，5 歲現場補 <b>¥2,700</b></div>
-      <div class="t">上午</div><div><b>10:00</b> NASPA 退房，搭<b>免費接駁</b>到越後湯澤站，過夜包寄放車站置物櫃</div>
-      <div class="t">租借</div><div>沿溫泉街步行約 10 分鐘到<b>湯澤高原纜車</b><br>爸爸到山腳 <b>LB 樓</b>租單板、雪靴<br>再到櫃檯買 4 小時纜車券</div>
-      <div class="t">上山</div><div><b>三人一起</b>搭纜車上山</div>
-      <div class="t">山頂</div><div>爸爸滑單板一小段時間<br>媽媽和女兒在山頂 <b>kumo cafe</b> 休息</div>
-      <div class="t">午餐</div><div><b>三人一起</b>在山頂吃午餐<br>餐飲約 15:00–15:30 結束</div>
-      <div class="t">下午</div><div>下山，爸爸在山腳<b>歸還單板、雪靴</b><br>回越後湯澤站取回過夜包<br>可順逛 <b>CoCoLo</b> 買伴手禮</div>
-      <div class="t">回程</div><div>搭<b>上越新幹線</b>回東京</div>
-      <div class="t">傍晚</div><div>傍晚抵達東京，入住<b>日比谷美居</b>，領取寄放的大行李 ✅</div>
+      <div class="t">10:00</div><div>NASPA 退房，搭<b>免費接駁</b>到越後湯澤站西口，寄放過夜包後走到東口</div>
+      <div class="t">10:30</div><div>從<b>東口</b>搭石打丸山免費接駁車<br><b>10:47</b> 到中央口</div>
+      <div class="t">抵達</div><div>爸爸到度假中心租單板、雪靴，並買纜車券</div>
+      <div class="t">上山</div><div>約 <b>11:20</b> 三人一起搭 Sunrise Express <b>密閉纜車</b>，約 7 分鐘</div>
+      <div class="t">玩雪</div><div>爸爸滑單板，午餐前會合<br>媽媽和女兒玩雪橇，或到咖啡廳、露台休息</div>
+      <div class="t">12:10</div><div>最晚此時到<b>咖啡廳 1 樓</b>報到、點外帶午餐</div>
+      <div class="t">12:40</div><div><b>圓頂帳篷</b>吃午餐，至 13:40<br>尚未預約</div>
+      <div class="t">下山</div><div>13:40 後再玩雪一下<br>約 14:05 下山，爸爸歸還雪具</div>
+      <div class="t">14:45</div><div>中央口搭免費接駁車<br><b>15:02</b> 到越後湯澤站東口，取回過夜包</div>
+      <div class="t">回程</div><div>可順逛 <b>CoCoLo</b> 買伴手禮<br>搭<b>上越新幹線</b>回東京</div>
+      <div class="t">傍晚</div><div>抵達東京，入住<b>日比谷美居</b>，領取寄放的大行李 ✅</div>
     </div>
-    <details class="more"><summary>寄物與天氣不佳備案</summary>
+    <div class="note">退房接駁較趕：請先收好行李，提早辦退房，搭 NASPA <b>10:00</b> 的接駁車（10:10 到站西口）。</div>
+    <details class="more"><summary>錯過班次與天氣不佳備案</summary>
       <ul>
-        <li><b>纜車山腳置物櫃</b>：衣物 <b>¥400</b>／行李箱 <b>¥600</b></li>
+        <li><b>沒趕上 10:30</b>：下一班免費接駁 <b>11:40</b>，11:57 到。<br>若一開始就打算搭這班，帳篷建議改訂 <b>13:50–14:50</b>，回程搭 15:40</li>
+        <li><b>回程晚一班</b>：中央口 <b>15:40</b> 發車，15:57 到越後湯澤站</li>
         <li><b>天氣不佳</b>：改逛越後湯澤站內 <b>CoCoLo</b></li>
       </ul>
-      <div class="links">
-        <a class="btn alt" href="https://www.yuzawakogen.com/winter/introduce/" target="_blank" rel="noopener">湯澤高原設施介紹</a>
-      </div>
+      <div class="links"><a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=CoCoLo+Echigo-Yuzawa" target="_blank" rel="noopener">CoCoLo 湯澤地圖</a></div>
     </details>
-    <p class="src">2026/12/29 查證</p>
+    <p class="src">接駁班次：2026/12/29 官方 2026–27 時刻表查證；其餘為估計時間</p>
   </div>
 
-  <div class="card kogen">
-    <h2>湯澤高原纜車 <span class="chip c-tent">尚未購票</span></h2>
-    <p class="hero-note">Yuzawa Kogen Ropeway・2/12（五）</p>
-    <div class="baths kogen-photos">
+  <div class="card ishiuchi">
+    <h2>石打丸山 <span class="chip c-tent">尚未購票</span></h2>
+    <p class="hero-note">The Veranda・2/12（五）</p>
+    <div class="baths ishiuchi-photos">
       <figure class="wide">
-        <a href="img/yuzawakogen-ropeway.jpg" target="_blank" rel="noopener" aria-label="放大查看湯澤高原纜車車廂"><img src="img/yuzawakogen-ropeway.jpg" alt="湯澤高原纜車藍色密閉車廂與冬季雪山" width="1200" height="800" loading="lazy"></a>
-        <figcaption><b>大型密閉纜車車廂</b></figcaption>
+        <a href="img/ishiuchi-dome.jpg" target="_blank" rel="noopener" aria-label="放大查看石打丸山圓頂帳篷"><img src="img/ishiuchi-dome.jpg" alt="石打丸山雪地上的透明圓頂帳篷" width="1024" height="682" loading="lazy"></a>
+        <figcaption><b>透明圓頂帳篷</b></figcaption>
       </figure>
-      <figure class="wide">
-        <a href="img/yuzawakogen-summit.jpg" target="_blank" rel="noopener" aria-label="放大查看湯澤高原區雪景"><img src="img/yuzawakogen-summit.jpg" alt="從湯澤高原區眺望冬季雪山" width="1200" height="675" loading="lazy"></a>
-        <figcaption><b>高原區雪景</b></figcaption>
+      <figure>
+        <a href="img/ishiuchi-gondola.jpg" target="_blank" rel="noopener" aria-label="放大查看 Sunrise Express 纜車"><img src="img/ishiuchi-gondola.jpg" alt="石打丸山 Sunrise Express 密閉纜車與雪景" width="480" height="295" loading="lazy"></a>
+        <figcaption><b>密閉式纜車</b></figcaption>
+      </figure>
+      <figure>
+        <a href="img/ishiuchi-snowplay.jpg" target="_blank" rel="noopener" aria-label="放大查看石打丸山玩雪區"><img src="img/ishiuchi-snowplay.jpg" alt="小朋友在石打丸山玩雪區玩雪橇" width="1200" height="800" loading="lazy"></a>
+        <figcaption><b>雪橇・玩雪區</b></figcaption>
       </figure>
     </div>
-    <ul><li>三人一起搭密閉纜車上山。</li>
-    </ul>
-    <details class="more"><summary>爸爸滑單板：租借與票券</summary>
-      <ul>
-        <li>上山前到<b>纜車山腳 LB 樓</b>租單板＋雪靴，<b>山頂沒有租借</b></li>
-        <li>雪衣褲、頭盔<b>爸爸自備</b></li>
+    <div class="total"><span>三人預估合計<small style="display:block;font-size:12px">爸爸 4 小時票，不含餐飲</small></span><span class="v">¥22,500</span></div>
+
+    <details class="more"><summary>圓頂帳篷與山上設施</summary>
+      <div class="price"><span>圓頂帳篷・60 分鐘<small>有暖氣，建議事先預約</small></span><span class="v">¥2,500／大人</span></div>
+      <ul style="margin-top:8px">
+        <li>建議 <b>12:40–13:40</b>，帶咖啡廳午餐進去吃</li>
+        <li>其他時段：10:20、11:30、13:50、15:00</li>
+        <li>到<b>咖啡廳 1 樓</b>報到；要點餐須<b>至少提早 30 分鐘</b></li>
+        <li>咖啡廳、露台 <b>10:00–16:00</b></li>
+        <li>雪橇、玩雪區已包含在票內</li>
       </ul>
-      <div class="price"><span>單板＋雪靴・半日<small>使用至 13:00</small></span><span class="v">¥4,500</span></div>
-      <div class="price"><span>單板＋雪靴・全日</span><span class="v">¥5,500</span></div>
-      <div class="price"><span>爸爸・4 小時纜車券<small>到櫃檯購買，含上下山纜車</small></span><span class="v">¥5,400</span></div>
-      <p class="src"><a href="https://www.yuzawakogen.com/winter/tickets/" target="_blank" rel="noopener">票價</a>、<a href="https://www.yuzawakogen.com/winter/rental/" target="_blank" rel="noopener">租借</a>：2026/12/29 官網查證</p>
+      <p class="src"><a href="https://ishiuchi.or.jp/winter/news/8749/" target="_blank" rel="noopener">2026/12/29 石打丸山官網查證</a></p>
+      <div class="links">
+        <a class="btn" href="https://ishiuchi.or.jp/winter/news/8749/" target="_blank" rel="noopener">圓頂帳篷預約資訊</a>
+      </div>
     </details>
-    <details class="more"><summary>票價、時間與交通</summary>
-      <ul>
-        <li><b>166 人座</b>大型密閉箱型纜車</li>
-        <li>直達海拔約 <b>1,000 公尺</b>的高原區</li>
-      </ul>
-      <h3>運行時間</h3>
-      <ul>
-        <li><b>08:40–17:00</b>，每小時 00／20／40 分發車</li>
-        <li>上山末班 <b>16:20</b></li>
-      </ul>
-      <h3>媽媽・觀光來回票</h3>
-      <div class="price"><span>大人・現場</span><span class="v">¥3,500</span></div>
-      <div class="price"><span>大人・官網事先購票</span><span class="v">¥2,600–¥3,200</span></div>
-      <div class="note">媽媽買觀光來回票，可<b>免費帶女兒</b>。<br>爸爸的 4 小時纜車券已含上下山纜車。</div>
-      <h3>選配・山頂玩雪公園</h3>
-      <div class="price"><span>纜車＋玩雪公園套票<small>大人・現場</small></span><span class="v">¥4,900</span></div>
-      <div class="price"><span>4–6 歲兒童 1 日券<small>現場</small></span><span class="v">¥1,800</span></div>
-      <div class="note">2026/12/28 玩雪公園因積雪不足<b>尚未開放</b>，出發前請再確認。</div>
-      <h3>交通</h3>
-      <ul>
-        <li>越後湯澤站沿溫泉街<b>步行約 10 分鐘</b></li>
-        <li>或從 NASPA 搭 4 雪場共通接駁巴士，<b>¥100／趟</b>，小學生以下免費</li>
-      </ul>
-      <p class="src">2026/12/28 官網查證</p>
+
+    <details class="more"><summary>票券、租借與費用</summary>
+      <h3>爸爸</h3>
+      <div class="price"><span>4 小時纜車券・櫃檯<small>建議，首次過閘門起算</small></span><span class="v">¥6,500</span></div>
+      <div class="price"><span>單板＋雪靴・一日<small>中央口度假中心</small></span><span class="v">¥6,000</span></div>
+      <p class="src">雪衣褲、頭盔爸爸自備。</p>
+      <p class="src">一日券備選：櫃檯 ¥8,500／網路 ¥7,900；網路票須在前一天以前購買。</p>
+      <h3>媽媽和女兒</h3>
+      <div class="price"><span>媽媽・纜車來回票</span><span class="v">¥3,500</span></div>
+      <div class="price"><span>女兒・兒童票<small>含纜車及圓頂帳篷</small></span><span class="v">¥1,500</span></div>
+      <h3>兩位大人圓頂帳篷</h3>
+      <div class="price"><span>¥2,500 × 2</span><span class="v">¥5,000</span></div>
+      <div class="total"><span>三人預估合計</span><span class="v">¥22,500</span></div>
+      <p class="src">2026/12/29 官網查證：<a href="https://ishiuchi.or.jp/winter/price/" target="_blank" rel="noopener">票價</a>、<a href="https://ishiuchi.or.jp/winter/rental/" target="_blank" rel="noopener">租借</a></p>
+      <div class="links"><a class="btn alt" href="https://ishiuchi.or.jp/winter/price/" target="_blank" rel="noopener">官網票價</a></div>
     </details>
+
+    <details class="more"><summary>免費接駁車時刻</summary>
+      <div class="price"><span>去程<small>越後湯澤站東口 → 中央口</small></span><span class="v">10:30 → 10:47</span></div>
+      <div class="price"><span>回程<small>中央口 → 越後湯澤站東口</small></span><span class="v">14:45 → 15:02</span></div>
+      <p class="src">2026/12/29 官網 2026–27 時刻表查證，出發前再確認。</p>
+      <div class="links"><a class="btn alt" href="https://ishiuchi.or.jp/winter/access/" target="_blank" rel="noopener">石打丸山交通官網</a></div>
+    </details>
+
     <div class="links">
-      <a class="btn" href="https://www.yuzawakogen.com/winter/tickets/" target="_blank" rel="noopener">官網票價・購票</a>
-      <a class="btn alt" href="https://www.yuzawakogen.com/winter/ropeway/" target="_blank" rel="noopener">看看實景・纜車官網</a>
-      <a class="btn alt" href="https://www.yuzawakogen.com/topics/winter-info-topics/" target="_blank" rel="noopener">官網營業公告</a>
+      <a class="btn" href="https://ishiuchi.or.jp/tips/snowterrace/en/" target="_blank" rel="noopener">看看實景・The Veranda 官網</a>
+      <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Ishiuchi+Maruyama+Ski+Resort" target="_blank" rel="noopener">Google Maps</a>
     </div>
   </div>
 
